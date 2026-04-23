@@ -7,6 +7,8 @@
 # LOCAL NOTES / DUMPS
 README.txt
 *.sql
+LOCAL-SETUP.md
+DEPLOY.md
 
 # NodeJs
 /node_modules
