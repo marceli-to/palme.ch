@@ -1,0 +1,213 @@
+field: de445667-9c14-47d1-a57f-9ed4b2395eed # Aktuell im Palmino
+fieldLayouts:
+  00c1c388-2b14-4655-932f-e3184bc49db6:
+    tabs:
+      -
+        elements:
+          -
+            fieldUid: d6c58176-ff64-4fad-99bd-1a4f909d012f # Bild
+            instructions: null
+            label: null
+            required: '1'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: df425797-fb74-4eb5-a295-3c41400c6572 # Titel
+            instructions: null
+            label: null
+            required: '1'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: ec19612a-ef72-4ec2-b996-fea5476f174a # Beschreibung
+            instructions: null
+            label: null
+            required: '0'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: b48ae047-72e3-4792-9352-f3c79445ae19 # Tabelle
+            instructions: null
+            label: null
+            required: '0'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: 19e63dc2-bd7d-4219-9638-ffdcac42b529 # Link
+            instructions: null
+            label: null
+            required: '0'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Content
+        sortOrder: 1
+fields:
+  19e63dc2-bd7d-4219-9638-ffdcac42b529: # Link
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: linkziel
+    instructions: Optional
+    name: Link
+    searchable: true
+    settings:
+      allowSelfRelations: false
+      limit: '1'
+      localizeRelations: false
+      selectionLabel: 'Link-Ziel auswählen'
+      showSiteMenu: true
+      source: null
+      sources:
+        - 'section:9c7ccc43-0490-4900-8c1a-31f56f7644fd' # Bestellformulare
+        - 'single:b29c3cf2-8699-452f-9c81-4a0452e17b6b' # Palmino
+        - 'section:aef4aa79-03cd-49ac-b5bf-c661fc9d1e16' # Produkte & Dienstleistungen
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: null
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Entries
+  b48ae047-72e3-4792-9352-f3c79445ae19: # Tabelle
+    columnSuffix: null
+    contentColumnType: text
+    fieldGroup: null
+    handle: tabelle
+    instructions: ''
+    name: Tabelle
+    searchable: true
+    settings:
+      addRowLabel: 'Zeile hinzufügen'
+      columnType: text
+      columns:
+        __assoc__:
+          -
+            - col1
+            -
+              __assoc__:
+                -
+                  - heading
+                  - Bezeichnung
+                -
+                  - handle
+                  - bezeichnung
+                -
+                  - width
+                  - ''
+                -
+                  - type
+                  - singleline
+          -
+            - col2
+            -
+              __assoc__:
+                -
+                  - heading
+                  - Preis
+                -
+                  - handle
+                  - preis
+                -
+                  - width
+                  - ''
+                -
+                  - type
+                  - singleline
+      defaults:
+        -
+          __assoc__:
+            -
+              - col1
+              - ''
+            -
+              - col2
+              - ''
+      maxRows: ''
+      minRows: ''
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\Table
+  d6c58176-ff64-4fad-99bd-1a4f909d012f: # Bild
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: bild
+    instructions: ''
+    name: Bild
+    searchable: true
+    settings:
+      allowSelfRelations: false
+      allowUploads: true
+      allowedKinds:
+        - image
+      defaultUploadLocationSource: 'volume:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+      defaultUploadLocationSubpath: palmino/aktuell
+      limit: '1'
+      localizeRelations: false
+      previewMode: full
+      restrictFiles: '1'
+      selectionLabel: 'Bild hinzufügen'
+      showSiteMenu: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      singleUploadLocationSource: 'volume:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+      singleUploadLocationSubpath: ''
+      source: null
+      sources:
+        - 'volume:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+      targetSiteId: null
+      useSingleFolder: false
+      validateRelatedElements: false
+      viewMode: large
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+  df425797-fb74-4eb5-a295-3c41400c6572: # Titel
+    columnSuffix: null
+    contentColumnType: text
+    fieldGroup: null
+    handle: titel
+    instructions: ''
+    name: Titel
+    searchable: true
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: ''
+      columnType: null
+      initialRows: '4'
+      multiline: ''
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  ec19612a-ef72-4ec2-b996-fea5476f174a: # Beschreibung
+    columnSuffix: null
+    contentColumnType: text
+    fieldGroup: null
+    handle: beschreibung
+    instructions: ''
+    name: Beschreibung
+    searchable: true
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: ''
+      columnType: null
+      initialRows: '4'
+      multiline: ''
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText

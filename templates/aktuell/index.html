@@ -1,0 +1,67 @@
+{% extends "_layout" %}
+
+{% block content %}
+
+    {% include '_header.html' %}
+
+    <div class="section pb-0">
+        <div class="container">
+            <div class="container-inner">
+                <h1 class="page-title text-green">Aktuell</h1>
+            </div>
+        </div>
+    </div>
+
+    <div class="section pt-0">
+        <div class="container">
+            <div class="container-inner">
+
+                <p>
+                    Treten Sie mit uns in Verbindung und besuchen Sie uns auf unseren Social Media Kanälen für die neuesten Updates und spannenden Inhalten:
+                </p>
+                <div style="display: flex; justify-content: flex-start; margin-bottom: 50px;">
+                    <a href="https://www.facebook.com/profile.php?id=61555768242906" target="_blank">
+                        <img src="/images/icons/facebook.png" alt="Facebook-Profil der Palme" style="width: 40px; height: 40px; margin-right: 20px;">
+                    </a>
+                    <a href="https://www.instagram.com/stiftungzurpalme/" target="_blank">
+                        <img src="/images/icons/instagram.png" alt="Instagram-Profil der Palme" style="width: 40px; height: 40px;">
+                    </a>
+                </div>
+
+                <div class="news-list">
+                    {% set aktuelles = craft.entries.section('aktuell').all() %}
+                    {% for news in aktuelles %}
+                    <div class="news">
+                        <div class="news-image">
+                            {% if news.hauptbild|length %}
+                            <img src="{{ news.hauptbild.one().getUrl('news') }}" class="news-image-img" alt="{{ news.hauptbild.one().title }}"/>
+                            {% endif %}
+                        </div>
+
+                        <div class="news-contents">
+                            <p class="news-date">{{ news.postDate| date("d. F Y") }}</p>
+                            <h3 class="news-title">{{ news.title }}</h3>
+
+                            {{ news.teaserTextFuerUebersichtsseite|replace({'<p>': '<p class="news-excerpt">'})|raw }}
+
+                            {% if news.inhalte|length %}
+                            <a class="btn btn-ui-outline news-readmore" href="{{ news.getUrl }}">weiterlesen</a>
+                            {% endif %}
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="section">
+        <div class="container">
+            <div class="container-inner" id="newsletter">
+
+                <h2 class="section-title text-green mb-1">Newsletter Anmeldung</h2>
+                <p style="margin-bottom:5px">Wir freuen uns, dass Sie sich für unseren Newsletter interessieren. Bitte geben Sie im folgenden Feld Ihre E-Mail Adresse ein und klicken Sie anschliessend auf "Anmelden".</p>
+            </div>
+        </div>
+    </div>
+{% endblock %}

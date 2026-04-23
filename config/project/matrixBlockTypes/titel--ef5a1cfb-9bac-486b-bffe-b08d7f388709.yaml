@@ -1,0 +1,41 @@
+field: 29307db4-f5d0-4573-9d9e-80c6cdc2373b # Abschnitt
+fieldLayouts:
+  de1475bd-d409-4554-baf5-cb8234623727:
+    tabs:
+      -
+        elements:
+          -
+            fieldUid: 4f8ca416-a66e-4e6c-b6f0-c79110831972 # Titel
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Content
+        sortOrder: 1
+fields:
+  4f8ca416-a66e-4e6c-b6f0-c79110831972: # Titel
+    columnSuffix: null
+    contentColumnType: text
+    fieldGroup: null
+    handle: titel
+    instructions: ''
+    name: Titel
+    searchable: true
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: ''
+      columnType: null
+      initialRows: '4'
+      multiline: ''
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+handle: titel
+name: Titel
+sortOrder: 1

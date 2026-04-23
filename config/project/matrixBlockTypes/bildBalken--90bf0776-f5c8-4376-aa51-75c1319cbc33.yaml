@@ -1,0 +1,55 @@
+field: 29307db4-f5d0-4573-9d9e-80c6cdc2373b # Abschnitt
+fieldLayouts:
+  6d48a704-4dbe-4efd-b3ea-020c801eebd3:
+    tabs:
+      -
+        elements:
+          -
+            fieldUid: 54ca20ed-5070-45e6-a5c5-78ac8e7d62fa # Bild
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Content
+        sortOrder: 1
+fields:
+  54ca20ed-5070-45e6-a5c5-78ac8e7d62fa: # Bild
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: bild
+    instructions: 'Balken mit Bild als Hintergrund, der über die ganze Seitenbreite geht'
+    name: Bild
+    searchable: true
+    settings:
+      allowSelfRelations: false
+      allowUploads: true
+      allowedKinds:
+        - image
+      defaultUploadLocationSource: 'volume:d1cc5236-1212-4141-9d2a-f62b5fff748a' # Header
+      defaultUploadLocationSubpath: balken/
+      limit: '1'
+      localizeRelations: false
+      previewMode: full
+      restrictFiles: '1'
+      selectionLabel: 'Bild hinzufügen'
+      showSiteMenu: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      singleUploadLocationSource: 'volume:d1cc5236-1212-4141-9d2a-f62b5fff748a' # Header
+      singleUploadLocationSubpath: balken/
+      source: null
+      sources: '*'
+      targetSiteId: null
+      useSingleFolder: true
+      validateRelatedElements: false
+      viewMode: large
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+handle: bildBalken
+name: Bild-Balken
+sortOrder: 7

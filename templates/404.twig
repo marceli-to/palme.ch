@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+    <link rel="stylesheet" href="/css/bootstrap.min.css">
+    <link rel="stylesheet" href="/js/lightbox/css/lightbox.css">
+    <link rel="stylesheet" href="/css/style.css?v=1.79">
+
+    <title>{% if craft.app.request.segments|first == "" %}Stiftung Palme{%else%}{% if title is defined %}{{ title }} - {%else%}{{ entry.title is defined and entry.title is not empty ? entry.title ~ " -" : ''}}{% endif %} Stiftung Palme{% endif %}</title>
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <link rel="manifest" href="/site.webmanifest">
+</head>
+<body class="{{ entry is defined and entry.section.handle == "home" ? 'home' : ''}}">
+
+	<div class="navbar navbar-expand-lg" id="navbar">
+		<div class="container">
+			<div class="navbar-inner">
+				<div class="navbar-left">
+					<button class="navbar-toggler" type="button">
+					    <span class="navbar-toggler-bars"></span>
+					</button>
+
+					<a class="navbar-brand" href="/">
+						<img src="/images/logo.png">
+					</a>
+				</div>
+
+				<div class="navbar-right" id="navbarNav">
+					<button class="navbar-toggler" type="button">
+					    <span class="navbar-toggler-close"></span>
+					</button>
+
+					<ul class="navbar-top">
+						<li>
+							<a href="/aktuell">Aktuell</a>
+						</li>
+						<li>
+							<a href="/stellen-wohnplaetze">Stellen & Wohnplätze</a>
+						</li>
+						<li>
+							<a href="/kontakt">Kontakt</a>
+						</li>
+						<li>
+							<a href="/spenden">Spenden</a>
+						</li>
+					</ul>
+
+{% macro meganav(slug) %}
+
+    {% if craft.entries.section(slug)|length %}
+    {% set pages = craft.entries.section(slug).level(1).all() %}
+    <div class="megamenu">
+        <div class="container">
+            <div class="row">
+                {% for page in pages %}
+                <div class="col">
+
+                    {% if page.type.name == "Link" and page.linkZiel|length %}
+                        {% set anker = page.anker != "" ? '#' ~ page.anker : '' %}
+                         <a href="{{ page.linkZiel.one().getUrl() }}{{anker}}" class="megamenu-link">
+                    {% else %}
+                        <a href="{{ page.getUrl() }}" class="megamenu-link">
+                    {% endif %}
+
+                        {% if page.iconNavigation|length %}
+                        <img src="{{ page.iconNavigation.one().getUrl() }}" class="megamenu-link-img">
+                        {% endif %}
+                        <span class="megamenu-link-label {{ slug == 'wohnenArbeiten' ? 'double' : '' }}">{{ page.title }}</span>
+                    </a>
+                    {% if page.hasDescendants() %}
+                    {% set subpages = craft.entries.section(slug).descendantOf(page).all() %}
+                    <div class="megamenu-submenu-toggler"></div>
+                    <ul class="megamenu-submenu-links">
+                        {% for subpage in subpages %}
+                        <li>
+                            {% if subpage.type.name == "Link" and subpage.linkZiel|length %}
+                                {% set anker = subpage.anker != "" ? '#' ~ subpage.anker : '' %}
+                                <a href="{{ subpage.linkZiel.one().getUrl() }}{{anker}}">
+                            {% else %}
+                                <a href="{{ subpage.getUrl() }}">
+                            {% endif %}
+                                {{ subpage.title }}
+                            </a>
+                        </li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+    </div>
+    {% endif %}
+
+{% endmacro %}
+
+					<ul class="navbar-nav">
+						<li class="nav-item">
+							<a class="nav-link" href="/#">Palme</a>
+							{{ _self.meganav('palme') }}
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="/#">Wohnen & Arbeiten</a>
+                            {{ _self.meganav('wohnenArbeiten') }}
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="/#">Produkte & Dienstleistungen</a>
+                            {{ _self.meganav('produkteDienstleistungen') }}
+						</li>
+						<li class="nav-item">
+							<a class="nav-link" href="/palmino">Palmino</a>
+						</li>
+					</ul>
+				</div>
+			</div>
+		</div>
+	</div>
+
+    <div class="section pb-0">
+        <div class="container">
+            <div class="container-inner">
+                <h1 class="page-title text-green">Seite nicht gefunden</h1>
+            </div>
+        </div>
+    </div>
+              
+    <div class="section pt-0 pb--0">
+        <div class="container">
+            <div class="container-inner e404">
+	    		<h2 id="anker-1-1" class="section-title text-green mb-1">Diese Seite scheint nicht zu existieren.</h2>
+			</div>
+        </div>
+    </div>
+
+
+	<div class="footer">
+		<div class="container">
+			<div class="container-inner">
+				<ul class="footer-logos">
+					<li>
+						<a target="_blank" href="https://www.bio-suisse.ch/">
+							<img src="/images/logos/logo-1.png" width="73" />
+						</a>
+					</li>
+					<li>
+						<a target="_blank" href="https://www.sqs.ch/de">
+							<img src="/images/logos/logo-2.png" width="59" />
+						</a>
+					</li>
+					<li>
+						<a target="_blank" href="https://www.curaviva-zh.ch/">
+							<img src="/images/logos/logo-3.png" width="128" />
+						</a>
+					</li>
+					<li>
+						<a target="_blank" href="https://insos.ch/">
+							<img src="/images/logos/logo-4.png" width="147" />
+						</a>
+					</li>
+					<li>
+						<a target="_blank" href="https://www.zuerioberland-regionalprodukte.ch/">
+							<img src="/images/logos/logo-5.png" width="137" />
+						</a>
+					</li>
+				</ul>
+
+				<p class="footer-text">
+					Stiftung zur Palme
+					<br/>
+					<span class="footer-text-divider">|</span>
+					{{ allgemeineAdresse.adresse|nl2br }}
+					<span class="footer-text-divider">|</span>
+					{{ allgemeineAdresse.plzOrt }}
+					<br/>
+					<span class="footer-text-divider">|</span>
+					<a href="tel:{{ allgemeineAdresse.telefon|replace({' ': ''}) }}">T {{ allgemeineAdresse.telefon }}</a>
+					<span class="footer-text-divider">|</span>
+					<a href="mailto:{{ allgemeineAdresse.eMail }}">{{ allgemeineAdresse.eMail }}</a>
+				</p>
+			</div>
+		</div>
+	</div>
+
+	<div class="footer-copyright">
+		<div class="container">
+			&copy; {{ now|date('Y')}} – Stiftung zur Palme
+			<ul class="footer-copyright-links">
+				<li>
+					<a href="/impressum">Impressum</a>
+				</li>
+				<li>
+					<a href="/datenschutz">Datenschutz</a>
+				</li>
+				<li>
+					<a href="https://www.stoz.ch" target="_blank">design by stoz</a>
+				</li>
+			</ul>
+		</div>
+	</div>
+
+	<div class="sticky-buttons">
+		<a href="/spenden" class="btn btn-donate">Spenden</a>
+		<button type="button" class="btn btn-newsletter" data-toggle="modal" data-target="#newsletterModal">Newsletter</button>
+		<a href="#" class="btn btn-scrollup">nach oben</a>
+	</div>
+
+    <div class="modal fade" id="newsletterModal" tabindex="-1" role="dialog" aria-labelledby="modalLabel" aria-hidden="true">
+      <div class="modal-dialog" role="document">
+        <div class="modal-content">
+          <div class="modal-header">
+            <h5 class="section-title text-green mb-1" id="modalLabel">Newsletter Anmeldung</h5>
+            <button type="button" class="close" data-dismiss="modal" aria-label="Close">
+              <span aria-hidden="true">&times;</span>
+            </button>
+          </div>
+          <div class="modal-body" id="modalbody">
+
+          </div>
+        </div>
+      </div>
+    </div>
+
+	<script src="/js/jquery-3.4.1.min.js"></script>
+	<script src="/js/bootstrap.bundle.min.js"></script>
+	<script src="/js/lightbox/js/lightbox.min.js"></script>
+	<script src="/js/script.js?v=1.6"></script>
+	<script id="n2g_script">
+	!function(e,t,n,c,r,a,i){e.Newsletter2GoTrackingObject=r,e[r]=e[r]||function(){(e[r].q=e[r].q||[]).push(arguments)},e[r].l=1*new Date,a=t.createElement(n),i=t.getElementsByTagName(n)[0],a.async=1,a.src=c,i.parentNode.insertBefore(a,i)}(window,document,"script","https://static.newsletter2go.com/utils.js","n2g");
+	var config = {"form": {"class": ""}, "container": {"type": "div","class": "row","style": ""},"row": {"type": "div","class": "col-lg-12","style": "margin-top: 15px;"},"columnLeft": {"type": "div","class": "","style": ""},"columnRight": {"type": "div","class": "","style": ""},"checkbox": {
+        "type": "input", "class": "form-controla", "style": "margin-right:10px;" }, "button": {"type": "button", "class": "btn btn-ui-outline news-readmore", "style": "" },"input": {"class": "form-control"}, "label": {"type": "label","class": "","style": "vertical-align: top; width: 90%"}};n2g('create', 'nyeu9u4j-t5tn8ycn-1015');n2g('subscribe:createForm', config, 'modalbody');
+
+    {% if craft.app.request.segments|first == "aktuell" %}
+    n2g('subscribe:createForm', config, 'newsletter');
+    {% endif %}
+	</script>
+</body>
+</html>

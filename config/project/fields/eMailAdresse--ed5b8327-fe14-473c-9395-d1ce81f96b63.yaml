@@ -1,0 +1,12 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: 48166e99-aff1-4078-80bd-cfdabfe26f85 # Bestellformulare
+handle: eMailAdresse
+instructions: 'Die interne E-Mail Adresse, an die die Bestellung gesendet werden soll'
+name: 'E-Mail Adresse'
+searchable: true
+settings:
+  placeholder: ''
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Email

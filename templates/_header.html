@@ -1,0 +1,61 @@
+{% if entry is defined and entry.section.handle == "aktuell"  %}
+
+{% set slide = craft.entries.section('home').one().header.one() %}
+
+{% elseif entry is not defined %}
+
+{% set slide = craft.entries.section('home').one().header.one() %}
+
+{% elseif entry.header is defined and entry.header|length %}
+
+{% set slide = entry.header.one() %}
+
+{% endif %}
+
+{% if slide.bild is defined and slide.bild|length %}
+
+    {% set sliderTransform = {
+        mode: 'crop',
+        width: 2000,
+        height: 1333,
+        quality: 95
+    } %}
+
+{% set img = slide.bild.one() %}
+
+{% if img %}
+    {% set imgStyles = "background-image: url('" ~ img.getUrl() ~ "');"|raw %}
+
+    {% if img.hasFocalPoint %}
+        {% set x = img.focalPoint | first * 100 ~ '%' %}
+        {% set y = img.focalPoint | last * 100 ~ '%' %}
+        {% set imgStyles = imgStyles ~ ' background-position: ' ~ [x, y]|join(' ') %}
+    {% endif %}
+{% endif %}
+
+{% if entry is defined and entry.section.handle == "home"  %}
+
+    <div class="banner banner-home">
+        <img src="{{ img.getUrl() }}" alt="">
+        <div class="container">
+            <div class="container-inner">
+                <h1 class="banner-title">
+                    <span class="banner-title-left">
+                        Herzlich
+                    </span>
+                    <span class="banner-title-right">
+                        willkommen
+                    </span>
+                </h1>
+            </div>
+        </div>
+    </div>
+
+{% else %}
+
+    <div class="banner banner-non-home" style="{{ imgStyles is defined ? imgStyles }}">
+    </div>
+
+{% endif %}
+
+{% endif %}

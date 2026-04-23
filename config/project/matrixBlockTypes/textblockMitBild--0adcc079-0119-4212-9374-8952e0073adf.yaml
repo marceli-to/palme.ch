@@ -1,0 +1,168 @@
+field: 29307db4-f5d0-4573-9d9e-80c6cdc2373b # Abschnitt
+fieldLayouts:
+  a56ea662-b186-474c-8a51-3a9b3ed80748:
+    tabs:
+      -
+        elements:
+          -
+            fieldUid: 211f0d20-5437-463f-8f0d-1405ad85733a # Titel
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: 3f6b2a53-f9bb-40bb-bd83-6d9f91b1b54b # Textblock
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: 7df64cb5-a3f2-4df1-a1e6-5dfb8a92476f # Bild
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: c0c755df-ea06-4ce0-80be-56f00a9a0a35 # Position
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Content
+        sortOrder: 1
+fields:
+  3f6b2a53-f9bb-40bb-bd83-6d9f91b1b54b: # Textblock
+    columnSuffix: null
+    contentColumnType: text
+    fieldGroup: null
+    handle: textblock
+    instructions: ''
+    name: Textblock
+    searchable: true
+    settings:
+      availableTransforms: '*'
+      availableVolumes:
+        - 51e2d8b5-b1e2-4fc9-8c8e-e58f297773c8 # Downloads
+        - 2719d54b-dedb-4dc7-a559-42dbb0be5122 # Bilder
+      columnType: text
+      configSelectionMode: choose
+      defaultTransform: ''
+      manualConfig: ''
+      purifierConfig: ''
+      purifyHtml: '1'
+      redactorConfig: Standard.json
+      removeEmptyTags: '1'
+      removeInlineStyles: '1'
+      removeNbsp: '1'
+      showHtmlButtonForNonAdmins: '1'
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      uiMode: enlarged
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\redactor\Field
+  7df64cb5-a3f2-4df1-a1e6-5dfb8a92476f: # Bild
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: bild
+    instructions: ''
+    name: Bild
+    searchable: true
+    settings:
+      allowSelfRelations: false
+      allowUploads: true
+      allowedKinds: null
+      defaultUploadLocationSource: 'volume:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+      defaultUploadLocationSubpath: ''
+      limit: '1'
+      localizeRelations: false
+      previewMode: full
+      restrictFiles: ''
+      selectionLabel: ''
+      showSiteMenu: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      singleUploadLocationSource: 'volume:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+      singleUploadLocationSubpath: ''
+      source: null
+      sources:
+        - 'volume:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+      targetSiteId: null
+      useSingleFolder: false
+      validateRelatedElements: false
+      viewMode: large
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+  211f0d20-5437-463f-8f0d-1405ad85733a: # Titel
+    columnSuffix: null
+    contentColumnType: text
+    fieldGroup: null
+    handle: titel
+    instructions: 'Kein Pflichtfeld, wird nur angezeigt wenn ausgefüllt'
+    name: Titel
+    searchable: true
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: ''
+      columnType: null
+      initialRows: '4'
+      multiline: ''
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  c0c755df-ea06-4ce0-80be-56f00a9a0a35: # Position
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: position
+    instructions: ''
+    name: Position
+    searchable: true
+    settings:
+      optgroups: true
+      options:
+        -
+          __assoc__:
+            -
+              - label
+              - 'Links vom Text'
+            -
+              - value
+              - linksVomText
+            -
+              - default
+              - '1'
+        -
+          __assoc__:
+            -
+              - label
+              - 'Rechts vom Text'
+            -
+              - value
+              - rechtsVomText
+            -
+              - default
+              - ''
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\Dropdown
+handle: textblockMitBild
+name: 'Textblock mit Bild'
+sortOrder: 3

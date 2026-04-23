@@ -1,0 +1,157 @@
+field: 29307db4-f5d0-4573-9d9e-80c6cdc2373b # Abschnitt
+fieldLayouts:
+  a277dc73-7d35-407b-a74e-d75c992e1df7:
+    tabs:
+      -
+        elements:
+          -
+            fieldUid: e40ded2c-d66c-4b4d-b922-6b5d8dc054e3 # Meilensteine
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Content
+        sortOrder: 1
+fields:
+  e40ded2c-d66c-4b4d-b922-6b5d8dc054e3: # Meilensteine
+    columnSuffix: null
+    contentColumnType: text
+    fieldGroup: null
+    handle: meilensteine
+    instructions: ''
+    name: Meilensteine
+    searchable: true
+    settings:
+      addRowLabel: 'Meilenstein hinzufügen'
+      columnType: text
+      columns:
+        __assoc__:
+          -
+            - col1
+            -
+              __assoc__:
+                -
+                  - heading
+                  - Jahr
+                -
+                  - handle
+                  - jahr
+                -
+                  - width
+                  - ''
+                -
+                  - type
+                  - singleline
+          -
+            - col2
+            -
+              __assoc__:
+                -
+                  - heading
+                  - Text
+                -
+                  - handle
+                  - text
+                -
+                  - width
+                  - ''
+                -
+                  - type
+                  - multiline
+          -
+            - col3
+            -
+              __assoc__:
+                -
+                  - heading
+                  - Breite
+                -
+                  - handle
+                  - breite
+                -
+                  - width
+                  - ''
+                -
+                  - type
+                  - select
+                -
+                  - options
+                  -
+                    -
+                      __assoc__:
+                        -
+                          - label
+                          - '3/12 (25%)'
+                        -
+                          - value
+                          - '3'
+                        -
+                          - default
+                          - false
+                    -
+                      __assoc__:
+                        -
+                          - label
+                          - '4/12 (33%)'
+                        -
+                          - value
+                          - '4'
+                        -
+                          - default
+                          - false
+                    -
+                      __assoc__:
+                        -
+                          - label
+                          - '5/12 (41%)'
+                        -
+                          - value
+                          - '5'
+                        -
+                          - default
+                          - false
+                    -
+                      __assoc__:
+                        -
+                          - label
+                          - '6/12 (50%)'
+                        -
+                          - value
+                          - '6'
+                        -
+                          - default
+                          - false
+                    -
+                      __assoc__:
+                        -
+                          - label
+                          - '8/12 (66%)'
+                        -
+                          - value
+                          - '8'
+                        -
+                          - default
+                          - false
+      defaults:
+        -
+          __assoc__:
+            -
+              - col1
+              - ''
+            -
+              - col2
+              - ''
+            -
+              - col3
+              - '3'
+      maxRows: ''
+      minRows: ''
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\Table
+handle: meilensteine
+name: Meilensteine
+sortOrder: 13

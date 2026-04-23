@@ -1,0 +1,130 @@
+{% set uid = craft.app.request.getParam('uid') %}
+{% set person = craft.entries.section('personen').slug(uid).one() %}
+{% if person %}
+<h2 class="member-details-name">{{ person.title }}</h2>
+<div class="member-details-position">
+	{{ person.titelPosition }}
+	{% if person.ausbildung %}
+	<br/>
+	{{ person.ausbildung }}
+	{% endif %}
+</div>
+
+<div class="row">
+	<div class="col-lg-10 ml-auto">
+		<img src="{{ person.portrait.one().getUrl() }}" class="member-details-image" alt="{{ person.portrait.one().title }}">
+	</div>
+
+	<div class="col-lg-1 d-none d-lg-block">
+		<ul class="member-details-socials">
+			{% if person.linkedin %}
+			<li>
+				<a target="_blank" rel="noopener noreferrer" href="{{ person.linkedin }}">
+					<i class="fab fa-linkedin"></i>
+				</a>
+			</li>
+			{% endif %}
+			
+			{% if person.xing %}
+			<li>
+				<a target="_blank" rel="noopener noreferrer" href="{{ person.xing }}">
+					<i class="fab fa-xing-square"></i>
+				</a>
+			</li>
+			{% endif %}
+		</ul>
+	</div>
+</div>
+
+<div  class="row">
+	<div class="col-9 col-lg-12">
+		<ul class="member-details-contacts">
+			{% if person.telefon %}
+			<li>
+				<a href="tel:{{ person.telefon }}">
+					<i class="fas fa-phone"></i>
+					{{ person.telefon }}
+				</a>
+			</li>
+			{% endif %}
+
+			{% if person.eMail %}
+			<li>
+				<a href="mailto:{{ person.eMail }}">
+					<i class="fas fa-envelope"></i>
+					{{ person.eMail }}
+				</a>
+			</li>
+			{% endif %}
+			
+			{% if person.webseite %}
+			<li>
+				<a target="_blank" rel="noopener noreferrer" href="{{ person.webseite }}">
+					<i class="fas fa-external-link-alt"></i>
+					{{ person.webseite }}
+				</a>
+			</li>
+			{% endif %}
+		</ul>
+	</div>
+
+	<div class="col-3 d-lg-none">
+		<ul class="member-details-socials">
+			{% if person.linkedin %}
+			<li>
+				<a target="_blank" rel="noopener noreferrer" href="{{ person.linkedin }}">
+					<i class="fab fa-linkedin"></i>
+				</a>
+			</li>
+			{% endif %}
+			
+			{% if person.xing %}
+			<li>
+				<a target="_blank" rel="noopener noreferrer" href="{{ person.xing }}">
+					<i class="fab fa-xing-square"></i>
+				</a>
+			</li>
+			{% endif %}
+		</ul>
+	</div>
+</div>
+
+{% if person.meineFaszinationUndLeidenschaftFuerMeinenBeruf %}
+<div class="row justify-content-center">
+	<div class="col-lg-3">
+		<h3 class="text-darkblue font-size-25px">Meine Faszination und Leidenschaft für meinen Beruf.</h3>
+	</div>
+
+	<div class="col-lg-7">
+		{{ person.meineFaszinationUndLeidenschaftFuerMeinenBeruf }}
+	</div>
+</div>
+{% endif %}
+
+{% if person.beruflicheErfahrungenUndAusbildungen %}
+<div class="row justify-content-center">
+	<div class="col-lg-3">
+		<h3 class="text-darkblue font-size-25px">Berufliche Erfahrungen und Ausbildungen.</h3>
+	</div>
+
+	<div class="col-lg-7">
+		{{ person.beruflicheErfahrungenUndAusbildungen }}
+	</div>
+</div>
+{% endif %}
+
+{% if person.undWennDieArbeitRuht %}
+<div class="row justify-content-center">
+	<div class="col-lg-3">
+		<h3 class="text-darkblue font-size-25px">Und wenn die Arbeit ruht…</h3>
+	</div>
+
+	<div class="col-lg-7">
+		{{ person.undWennDieArbeitRuht }}
+	</div>
+</div>
+{% endif %}
+
+{% else %}
+	{% exit 404 %}
+{% endif %}

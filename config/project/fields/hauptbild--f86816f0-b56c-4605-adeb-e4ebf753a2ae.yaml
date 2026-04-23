@@ -1,0 +1,34 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: 55b60248-b91d-4344-b0fb-57bcd16f8b0b # Aktuelles
+handle: hauptbild
+instructions: ''
+name: Hauptbild
+searchable: true
+settings:
+  allowSelfRelations: false
+  allowUploads: true
+  allowedKinds:
+    - image
+  defaultUploadLocationSource: 'volume:de5e7711-3390-4bc5-9ec7-d2526829a6a2' # Aktuelles
+  defaultUploadLocationSubpath: ''
+  limit: '1'
+  localizeRelations: false
+  previewMode: full
+  restrictFiles: '1'
+  selectionLabel: 'Bild hinzufügen'
+  showSiteMenu: true
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  singleUploadLocationSource: 'volume:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+  singleUploadLocationSubpath: ''
+  source: null
+  sources:
+    - 'volume:de5e7711-3390-4bc5-9ec7-d2526829a6a2' # Aktuelles
+  targetSiteId: null
+  useSingleFolder: false
+  validateRelatedElements: false
+  viewMode: large
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Assets

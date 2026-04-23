@@ -1,0 +1,19 @@
+fieldLayouts:
+  2c447c3a-77dd-4c11-936b-8a9587ce52df:
+    tabs:
+      -
+        elements:
+          -
+            fieldUid: 5fde52f3-136d-4b82-b7de-08a143256887 # Bestätigungstext
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Bestellformulare
+        sortOrder: 1
+handle: bestellformulare
+name: Bestellformulare
+sortOrder: 3

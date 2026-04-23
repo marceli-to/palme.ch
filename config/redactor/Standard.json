@@ -1,0 +1,16 @@
+{
+  "buttons": [ "bold", "italic", "unorderedlist", "orderedlist", "link", "image", "file", "video" ],
+  "plugins": [ "video", "email", "table" ],
+  "linkNewTab": true,
+  "toolbarFixed": true,
+  "formattingAdd": {
+    "Teaser": {
+        "title": "Teaser",
+        "api": "module.block.format",
+        "args": {
+            "tag": "p",
+            "class": "teaser"
+        }
+    }
+	}
+}

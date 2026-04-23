@@ -1,0 +1,29 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: fdd7ad79-29c5-4c8f-836a-ce5d1d6f9b9d # Common
+handle: inhalte
+instructions: ''
+name: Inhalte
+searchable: true
+settings:
+  columns:
+    __assoc__:
+      -
+        - 29307db4-f5d0-4573-9d9e-80c6cdc2373b # Abschnitt
+        -
+          __assoc__:
+            -
+              - width
+              - ''
+  contentTable: '{{%stc_inhalte}}'
+  fieldLayout: row
+  maxRows: ''
+  minRows: ''
+  placeholderKey: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  selectionLabel: 'Abschnitt hinzufügen'
+  staticField: ''
+translationKeyFormat: null
+translationMethod: site
+type: verbb\supertable\fields\SuperTableField

@@ -1,0 +1,29 @@
+columnSuffix: null
+contentColumnType: text
+fieldGroup: 55b60248-b91d-4344-b0fb-57bcd16f8b0b # Aktuelles
+handle: einleitungstext
+instructions: ''
+name: Einleitungstext
+searchable: true
+settings:
+  availableTransforms: '*'
+  availableVolumes:
+    - 51e2d8b5-b1e2-4fc9-8c8e-e58f297773c8 # Downloads
+    - 2719d54b-dedb-4dc7-a559-42dbb0be5122 # Bilder
+  columnType: text
+  configSelectionMode: choose
+  defaultTransform: ''
+  manualConfig: ''
+  purifierConfig: ''
+  purifyHtml: '1'
+  redactorConfig: Standard.json
+  removeEmptyTags: '1'
+  removeInlineStyles: '1'
+  removeNbsp: '1'
+  showHtmlButtonForNonAdmins: true
+  showUnpermittedFiles: false
+  showUnpermittedVolumes: false
+  uiMode: enlarged
+translationKeyFormat: null
+translationMethod: none
+type: craft\redactor\Field

@@ -1,0 +1,116 @@
+field: 9f72e2db-8683-4f54-a508-611c22efd60e # Inhalte
+fieldLayouts:
+  de53f65d-3728-476e-8017-609e05d7211a:
+    tabs:
+      -
+        elements:
+          -
+            fieldUid: 009605de-f554-4240-8f9e-320864ca87be # Titel
+            instructions: null
+            label: null
+            required: '0'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: be9fb8fb-887d-4021-ab53-ed2893b292b4 # Hauptadresse
+            instructions: null
+            label: null
+            required: '0'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: 674abe59-d8af-4cbd-a39b-af74b9812097 # Bereiche
+            instructions: null
+            label: null
+            required: '0'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Content
+        sortOrder: 1
+fields:
+  674abe59-d8af-4cbd-a39b-af74b9812097: # Bereiche
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: bereiche
+    instructions: ''
+    name: Bereiche
+    searchable: true
+    settings:
+      columns:
+        __assoc__:
+          -
+            - a937dc6a-ef57-4811-b8a6-201935148541 # Bereich
+            -
+              __assoc__:
+                -
+                  - width
+                  - ''
+          -
+            - f35ba33c-dabe-4014-b6c5-a8aa8970a0ef # Text
+            -
+              __assoc__:
+                -
+                  - width
+                  - ''
+      contentTable: '{{%stc_29_bereiche}}'
+      fieldLayout: matrix
+      maxRows: ''
+      minRows: ''
+      placeholderKey: null
+      propagationKeyFormat: null
+      propagationMethod: all
+      selectionLabel: 'Bereich hinzufügen'
+      staticField: ''
+    translationKeyFormat: null
+    translationMethod: site
+    type: verbb\supertable\fields\SuperTableField
+  009605de-f554-4240-8f9e-320864ca87be: # Titel
+    columnSuffix: null
+    contentColumnType: text
+    fieldGroup: null
+    handle: titel
+    instructions: ''
+    name: Titel
+    searchable: true
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: ''
+      columnType: null
+      initialRows: '4'
+      multiline: ''
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  be9fb8fb-887d-4021-ab53-ed2893b292b4: # Hauptadresse
+    columnSuffix: null
+    contentColumnType: text
+    fieldGroup: null
+    handle: hauptadresse
+    instructions: 'Wird rechts vom Titel angezeigt'
+    name: Hauptadresse
+    searchable: true
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: ''
+      columnType: null
+      initialRows: '4'
+      multiline: ''
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+handle: adressbereich
+name: Adressbereich
+sortOrder: 3

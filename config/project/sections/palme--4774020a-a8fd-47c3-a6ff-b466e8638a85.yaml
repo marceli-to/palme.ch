@@ -1,0 +1,27 @@
+defaultPlacement: end
+enableVersioning: true
+handle: palme
+name: Palme
+previewTargets:
+  -
+    __assoc__:
+      -
+        - label
+        - 'Primäre eintrag Seite'
+      -
+        - urlFormat
+        - '{url}'
+      -
+        - refresh
+        - '1'
+propagationMethod: all
+siteSettings:
+  e9fb0cc0-719a-4e9b-94c9-dab2aeb5c53c: # palme.ch
+    enabledByDefault: true
+    hasUrls: true
+    template: _content_generic
+    uriFormat: '{parent.uri ?? ''palme''}/{slug}'
+structure:
+  maxLevels: null
+  uid: 74d9ab6a-b81b-4790-b905-b045dc695a65
+type: structure

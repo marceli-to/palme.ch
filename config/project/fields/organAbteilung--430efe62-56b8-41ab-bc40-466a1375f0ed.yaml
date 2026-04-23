@@ -1,0 +1,16 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: 1792167b-3c80-4c16-b146-d8c45dd38b56 # Palme
+handle: organAbteilung
+instructions: ''
+name: 'Organ / Abteilung'
+searchable: true
+settings:
+  contentTable: '{{%matrixcontent_organabteilung}}'
+  maxBlocks: ''
+  minBlocks: ''
+  propagationKeyFormat: null
+  propagationMethod: all
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

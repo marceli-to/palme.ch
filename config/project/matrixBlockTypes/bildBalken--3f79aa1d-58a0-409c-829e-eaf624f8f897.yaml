@@ -1,0 +1,55 @@
+field: 9f72e2db-8683-4f54-a508-611c22efd60e # Inhalte
+fieldLayouts:
+  73052950-96b9-43af-8308-d852ce555f78:
+    tabs:
+      -
+        elements:
+          -
+            fieldUid: 6f186a50-c08d-444b-bb4d-1f70aa32c354 # Bild
+            instructions: null
+            label: null
+            required: '0'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Content
+        sortOrder: 1
+fields:
+  6f186a50-c08d-444b-bb4d-1f70aa32c354: # Bild
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: bild
+    instructions: ''
+    name: Bild
+    searchable: true
+    settings:
+      allowSelfRelations: false
+      allowUploads: true
+      allowedKinds:
+        - image
+      defaultUploadLocationSource: 'volume:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+      defaultUploadLocationSubpath: ''
+      limit: '1'
+      localizeRelations: false
+      previewMode: full
+      restrictFiles: '1'
+      selectionLabel: 'Bild hinzufügen'
+      showSiteMenu: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      singleUploadLocationSource: 'volume:d1cc5236-1212-4141-9d2a-f62b5fff748a' # Header
+      singleUploadLocationSubpath: balken/
+      source: null
+      sources: '*'
+      targetSiteId: null
+      useSingleFolder: true
+      validateRelatedElements: false
+      viewMode: large
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+handle: bildBalken
+name: Bild-Balken
+sortOrder: 4

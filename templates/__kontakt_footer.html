@@ -1,0 +1,102 @@
+
+	<div class="section global-contact-section" id="kf">
+		<div class="container">
+			<h2 class="section-subtitle">Coaching anfragen</h2>
+			<h3 class="section-title">Vor welchen Herausforderungen stehen Sie?</h3>
+
+			<div class="row">
+				<div class="col-lg-4">
+					<p class="font-size-25px text-center text-lg-left mb-3"><b>Sprechen Sie mit uns darüber.</b></p>
+
+					<p class="d-none d-lg-block">Wir freuen uns, von Ihnen zu hören. Nutzen Sie die Kontaktmöglichkeit Ihrer Wahl und wir melden uns so bald wie möglich bei Ihnen.</p>
+
+					<ul class="contacts-list">
+						<li>
+							<a href="tel:{{ firmendetails.telefon|replace({' ': ''}) }}">
+								<i class="fas fa-phone-alt"></i>
+								<span class="d-none d-lg-inline-block">{{ firmendetails.telefon }}</span>
+								<span class="d-block d-lg-none">Anrufen</span>
+							</a>
+						</li>
+
+						<li>
+							<a href="mailto:{{ firmendetails.eMail }}">
+								<i class="fas fa-envelope"></i>
+								<span class="d-none d-lg-inline-block">{{ firmendetails.eMail }}</span>
+								<span class="d-block d-lg-none">E-Mail</span>
+							</a>
+						</li>
+					</ul>
+				</div>
+
+				<div class="col-lg-8">
+					{% if craft.app.session.hasFlash('notice') or craft.app.session.hasFlash('success')  %}
+						<div class="alert alert-success" role="alert">
+							{{ craft.app.session.getFlash('notice') ~ craft.app.session.getFlash('success') }}
+						</div>
+					{% elseif craft.app.session.hasFlash('error') %}
+					<div class=="alert alert-danger" role="alert">
+						{{ craft.app.session.getFlash('error') }}
+					</div>
+					{% endif %}			
+				
+					<form class="contact-form" method="post">
+						{{ csrfInput() }}
+						<input type="hidden" name="action" value="contact-form/send">
+						<input id="hpf" name="hpf" type="text">
+						{{ redirectInput(craft.app.request.absoluteUrl~'#kf') }}
+							
+						<p class="mb-3">{{ titel is defined ? titel : "Eine Kurznachricht schreiben:" }}</p>
+						<div class="row">
+							<div class="col-lg-6">
+								<div class="form-group">
+									<label class="control-label">Vorname</label>
+									<input type="text" class="form-control" name="message[Vorname]" value=""/>
+								</div>
+							</div>
+
+							<div class="col-lg-6">
+								<div class="form-group">
+									<label class="control-label">Name</label>
+									<input type="text" class="form-control" name="fromName" required="" value="{{ message.fromName ?? '' }}"/>
+								</div>
+							</div>
+
+							<div class="col-lg-6">
+								<div class="form-group">
+									<label class="control-label">Telefon</label>
+									<input type="text" class="form-control" name="message[Telefonnummer]" value=""/>
+								</div>
+							</div>
+
+							<div class="col-lg-6">
+								<div class="form-group">
+									<label class="control-label">E-Mail</label>
+									<input type="email" class="form-control" name="fromEmail" required="" value=""/>
+								</div>
+							</div>
+							
+							<div class="col-lg-6">
+								<div class="form-group mb-lg-0">
+									<label class="control-label">Nachricht</label>
+									<textarea class="form-control" name="message" rows="2">{{ message.message ?? '' }}</textarea>
+								</div>
+							</div>
+
+							<div class="col-lg-6">
+								<div class="form-group mb-0">
+									<p class="font-size-14px mb-3">
+										<label class="mb-0">
+											<input type="checkbox" required name=""> Ich akzeptiere die <a href="/datenschutz" class="text-inherit">Datenschutzbestimmungen</a>.
+										</label>
+									</p>
+
+									<input type="submit" class="btn btn-outline-ui" name="" value="Senden">
+								</div>
+							</div>	
+						</div>
+					</form>
+				</div>
+			</div>
+		</div>
+	</div>

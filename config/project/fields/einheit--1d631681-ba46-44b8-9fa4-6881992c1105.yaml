@@ -1,0 +1,19 @@
+columnSuffix: null
+contentColumnType: text
+fieldGroup: 48166e99-aff1-4078-80bd-cfdabfe26f85 # Bestellformulare
+handle: einheit
+instructions: 'z.B. Anzahl, Stück, usw.'
+name: Einheit
+searchable: true
+settings:
+  byteLimit: null
+  charLimit: null
+  code: ''
+  columnType: null
+  initialRows: '4'
+  multiline: ''
+  placeholder: Anzahl
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

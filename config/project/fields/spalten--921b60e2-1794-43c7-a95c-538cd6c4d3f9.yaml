@@ -1,0 +1,16 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: fdd7ad79-29c5-4c8f-836a-ce5d1d6f9b9d # Common
+handle: spalten
+instructions: ''
+name: Spalten
+searchable: true
+settings:
+  contentTable: '{{%matrixcontent_spalten}}'
+  maxBlocks: '4'
+  minBlocks: ''
+  propagationKeyFormat: null
+  propagationMethod: all
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Matrix

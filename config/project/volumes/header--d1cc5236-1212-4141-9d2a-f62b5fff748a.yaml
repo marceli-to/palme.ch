@@ -1,0 +1,38 @@
+fieldLayouts:
+  f5ce59fc-3d27-41b2-9488-95a6ae445113:
+    tabs:
+      -
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            id: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\assets\AssetTitleField
+            warning: null
+            width: 100
+        name: Inhalt
+        sortOrder: 1
+fs: header
+handle: header
+hasUrls: true
+name: Header
+sortOrder: 4
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+url: $CDN_URL

@@ -1,0 +1,27 @@
+defaultPlacement: end
+enableVersioning: true
+handle: produkteDienstleistungen
+name: 'Produkte & Dienstleistungen'
+previewTargets:
+  -
+    __assoc__:
+      -
+        - label
+        - 'Primäre eintrag Seite'
+      -
+        - urlFormat
+        - '{url}'
+      -
+        - refresh
+        - '1'
+propagationMethod: all
+siteSettings:
+  e9fb0cc0-719a-4e9b-94c9-dab2aeb5c53c: # palme.ch
+    enabledByDefault: true
+    hasUrls: true
+    template: _content_generic
+    uriFormat: '{parent.uri ?? ''produkte-dienstleistungen''}/{slug}'
+structure:
+  maxLevels: 2
+  uid: 19991688-c263-4ffb-a386-473a966feacb
+type: structure

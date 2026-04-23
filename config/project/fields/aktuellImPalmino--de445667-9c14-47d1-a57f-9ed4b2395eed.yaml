@@ -1,0 +1,57 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: 6444c1e2-c21b-46de-8389-5294646fadbf # Palmino
+handle: aktuellImPalmino
+instructions: ''
+name: 'Aktuell im Palmino'
+searchable: true
+settings:
+  columns:
+    __assoc__:
+      -
+        - d6c58176-ff64-4fad-99bd-1a4f909d012f # Bild
+        -
+          __assoc__:
+            -
+              - width
+              - ''
+      -
+        - df425797-fb74-4eb5-a295-3c41400c6572 # Titel
+        -
+          __assoc__:
+            -
+              - width
+              - ''
+      -
+        - ec19612a-ef72-4ec2-b996-fea5476f174a # Beschreibung
+        -
+          __assoc__:
+            -
+              - width
+              - ''
+      -
+        - b48ae047-72e3-4792-9352-f3c79445ae19 # Tabelle
+        -
+          __assoc__:
+            -
+              - width
+              - ''
+      -
+        - 19e63dc2-bd7d-4219-9638-ffdcac42b529 # Link
+        -
+          __assoc__:
+            -
+              - width
+              - ''
+  contentTable: '{{%stc_aktuellimpalmino}}'
+  fieldLayout: row
+  maxRows: ''
+  minRows: ''
+  placeholderKey: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  selectionLabel: 'Produkt hinzufügen'
+  staticField: ''
+translationKeyFormat: null
+translationMethod: site
+type: verbb\supertable\fields\SuperTableField

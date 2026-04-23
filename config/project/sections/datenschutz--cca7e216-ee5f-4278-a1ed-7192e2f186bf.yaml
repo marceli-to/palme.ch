@@ -1,0 +1,24 @@
+defaultPlacement: end
+enableVersioning: true
+handle: datenschutz
+name: Datenschutz
+previewTargets:
+  -
+    __assoc__:
+      -
+        - label
+        - 'Primäre eintrag Seite'
+      -
+        - urlFormat
+        - '{url}'
+      -
+        - refresh
+        - '1'
+propagationMethod: all
+siteSettings:
+  e9fb0cc0-719a-4e9b-94c9-dab2aeb5c53c: # palme.ch
+    enabledByDefault: true
+    hasUrls: true
+    template: _content_generic
+    uriFormat: datenschutz
+type: single

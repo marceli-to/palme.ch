@@ -1,0 +1,27 @@
+defaultPlacement: end
+enableVersioning: true
+handle: wohnenArbeiten
+name: 'Wohnen & Arbeiten'
+previewTargets:
+  -
+    __assoc__:
+      -
+        - label
+        - 'Primäre eintrag Seite'
+      -
+        - urlFormat
+        - '{url}'
+      -
+        - refresh
+        - '1'
+propagationMethod: all
+siteSettings:
+  e9fb0cc0-719a-4e9b-94c9-dab2aeb5c53c: # palme.ch
+    enabledByDefault: true
+    hasUrls: true
+    template: _content_generic
+    uriFormat: '{parent.uri ?? ''wohnen-arbeiten''}/{slug}'
+structure:
+  maxLevels: 2
+  uid: 7dcd586e-7aaf-4344-9d75-ce599d44e25f
+type: structure

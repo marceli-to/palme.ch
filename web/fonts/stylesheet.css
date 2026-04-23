@@ -1,0 +1,33 @@
+@font-face {
+    font-family: 'Helvetica Neue LT Std';
+    src: url('HelveticaNeueLTStd-Cn.eot');
+    src: url('HelveticaNeueLTStd-Cn.eot?#iefix') format('embedded-opentype'),
+        url('HelveticaNeueLTStd-Cn.woff2') format('woff2'),
+        url('HelveticaNeueLTStd-Cn.woff') format('woff'),
+        url('HelveticaNeueLTStd-Cn.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Helvetica Neue LT Std';
+    src: url('HelveticaNeueLTStd-BdCn.eot');
+    src: url('HelveticaNeueLTStd-BdCn.eot?#iefix') format('embedded-opentype'),
+        url('HelveticaNeueLTStd-BdCn.woff2') format('woff2'),
+        url('HelveticaNeueLTStd-BdCn.woff') format('woff'),
+        url('HelveticaNeueLTStd-BdCn.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+@font-face {
+    font-family: 'Helvetica Neue LT Std';
+    src: url('HelveticaNeueLTStd-LtCn.eot');
+    src: url('HelveticaNeueLTStd-LtCn.eot?#iefix') format('embedded-opentype'),
+        url('HelveticaNeueLTStd-LtCn.woff2') format('woff2'),
+        url('HelveticaNeueLTStd-LtCn.woff') format('woff'),
+        url('HelveticaNeueLTStd-LtCn.ttf') format('truetype');
+    font-weight: 300;
+    font-style: normal;
+}
+

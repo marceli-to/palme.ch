@@ -1,0 +1,38 @@
+fieldLayouts:
+  9a3f35a0-fc5a-4f57-8721-f1a77eca898b:
+    tabs:
+      -
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            id: null
+            instructions: null
+            label: null
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\assets\AssetTitleField
+            warning: null
+            width: 100
+        name: Inhalt
+        sortOrder: 1
+fs: downloads
+handle: downloads
+hasUrls: true
+name: Downloads
+sortOrder: 2
+titleTranslationKeyFormat: null
+titleTranslationMethod: site
+url: $CDN_URL

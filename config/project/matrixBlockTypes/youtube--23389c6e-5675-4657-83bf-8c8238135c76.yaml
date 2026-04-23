@@ -1,0 +1,65 @@
+field: 29307db4-f5d0-4573-9d9e-80c6cdc2373b # Abschnitt
+fieldLayouts:
+  6c44f11e-2a07-4cd4-8915-8640db0b1f17:
+    tabs:
+      -
+        elements:
+          -
+            fieldUid: fe9159ca-22c4-4f81-be49-16a5133e818e # Video ID
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: fd272556-ec78-4fc3-a1d7-32c365800f38 # Autoplay
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Content
+        sortOrder: 1
+fields:
+  fd272556-ec78-4fc3-a1d7-32c365800f38: # Autoplay
+    columnSuffix: pmwxidsn
+    contentColumnType: boolean
+    fieldGroup: null
+    handle: autoplay
+    instructions: 'Soll das Video automatisch gestartet werden? Bei Autoplay wird der Ton stummgestellt und muss vom Besucher aktiviert werden.'
+    name: Autoplay
+    searchable: false
+    settings:
+      default: false
+      offLabel: null
+      onLabel: null
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\Lightswitch
+  fe9159ca-22c4-4f81-be49-16a5133e818e: # Video ID
+    columnSuffix: xuttknks
+    contentColumnType: string(44)
+    fieldGroup: null
+    handle: videoId
+    instructions: 'Nur die ID des Videos (z.B. Dq5rMTR_RqI). Normalerweise 11 Zeichen lang.'
+    name: 'Video ID'
+    searchable: false
+    settings:
+      byteLimit: null
+      charLimit: 11
+      code: ''
+      columnType: null
+      initialRows: '4'
+      multiline: ''
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+handle: youtube
+name: Youtube
+sortOrder: 17

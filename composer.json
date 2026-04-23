@@ -1,0 +1,61 @@
+{
+  "require": {
+    "craftcms/cms": "4.17.13.1",
+    "craftcms/redactor": "^3.1.0",
+    "craftcms/security-patches": "dev-main",
+    "dolphiq/redirect": "^2.0.1",
+    "fortrabbit/craft-object-storage": "^3.0.0",
+    "solspace/craft-freeform": "^4.0.0",
+    "verbb/expanded-singles": "^2.0.5",
+    "verbb/super-table": "^3.0.15",
+    "vlucas/phpdotenv": "^5.4.0"
+  },
+  "require-dev": {
+    "yiisoft/yii2-shell": "^2.0.3"
+  },
+  "conflict": {
+    "solspace/craft-freeform": "^5.0.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "modules\\": "modules/"
+    }
+  },
+  "config": {
+    "sort-packages": true,
+    "optimize-autoloader": true,
+    "platform": {
+      "php": "8.2.27"
+    },
+    "allow-plugins": {
+      "yiisoft/yii2-composer": true,
+      "craftcms/plugin-installer": true,
+      "kylekatarnls/update-helper": true
+    }
+  },
+  "scripts": {
+    "pre-craft-update": [
+      "@php craft db/backup --interactive=0 || exit 0"
+    ],
+    "post-craft-update": [
+      "Composer\\Config::disableProcessTimeout",
+      "@php craft install/check && php craft clear-caches/all --interactive=0 || exit 0",
+      "@php craft install/check && php craft migrate/all --interactive=0 || exit 0",
+      "@php craft install/check && php craft project-config/apply --interactive=0 || exit 0"
+    ],
+    "post-root-package-install": [
+      "@php -r \"file_exists('.env') || copy('.env.example', '.env');\""
+    ],
+    "pre-update-cmd": "@pre-craft-update",
+    "post-update-cmd": "@post-craft-update",
+    "pre-install-cmd": "@pre-craft-update",
+    "post-install-cmd": "@post-craft-update"
+  },
+  "repositories": [
+    {
+      "type": "composer",
+      "url": "https://composer.craftcms.com",
+      "canonical": false
+    }
+  ]
+}

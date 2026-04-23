@@ -1,0 +1,19 @@
+columnSuffix: null
+contentColumnType: text
+fieldGroup: 48166e99-aff1-4078-80bd-cfdabfe26f85 # Bestellformulare
+handle: abholort
+instructions: 'z.B. palmino oder Gärtnerei Laden'
+name: Abholort
+searchable: true
+settings:
+  byteLimit: null
+  charLimit: null
+  code: ''
+  columnType: null
+  initialRows: '4'
+  multiline: ''
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

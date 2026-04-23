@@ -1,0 +1,19 @@
+columnSuffix: null
+contentColumnType: string(1000)
+fieldGroup: 38e77d02-ae3d-4af7-a861-392ba6efc38d # SEO
+handle: metaDescription
+instructions: "Die optimale Länge der Meta-Description liegt bei 140 bis 155 Zeichen. Dieses Feld ist daher auf maximal 250 Zeichen beschränkt.\r\nWenn das Feld leer gelassen wird, wird keine Meta-Description ausgegeben. "
+name: Meta-Description
+searchable: true
+settings:
+  byteLimit: null
+  charLimit: 250
+  code: ''
+  columnType: null
+  initialRows: '4'
+  multiline: ''
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

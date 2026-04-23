@@ -1,0 +1,6 @@
+{
+  "buttons": ["bold", "italic", "unorderedlist", "link"],
+  "plugins": ["email"],
+  "linkNewTab": true,
+  "toolbarFixed": true
+}

@@ -1,0 +1,33 @@
+{# subject: Neue Bestellung (Produkt: {{ formular }}) #}
+{# fromEmail: info@palme.ch #}
+{# fromName: palme.ch #}
+{# replyToName:  #}
+{# replyToEmail: {{ email }} #}
+{# cc:  #}
+{# bcc:  #}
+{# includeAttachments: false #}
+{# presetAssets:  #}
+{# templateName: Bestellung #}
+{# description:  #}
+
+<p>Bestellung vom: {{ dateCreated|date('d.m.Y \\u\\m H:i:s \\U\\h\\r') }}</p>
+<ul>
+{% for field in allFields %}
+	{% if field.handle != 'message' %}
+		{% if field.label == 'Abholtermin' %}
+		<li>{{ field.label }}: {{ field.valueAsString|date('d.m.Y') }}</li>
+		{% elseif field.handle == 'bestellung' %}
+		<li>Bestellung:</li>
+		<ul>
+		{% for orderItem in field.value %}
+		<li>{{ orderItem[1] }} x {{ orderItem[0] }} (CHF {{ orderItem[2] }})</li>
+		{% endfor %}
+		</ul>
+		{% else %}
+		<li>{{ field.label }}: {{ field.valueAsString }}</li>
+		{% endif %}
+	{% endif %}
+{% endfor %}
+</ul>
+Bemerkungen:<br />
+{{ message|nl2br }}

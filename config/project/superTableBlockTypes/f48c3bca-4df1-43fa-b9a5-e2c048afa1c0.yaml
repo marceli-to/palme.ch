@@ -1,0 +1,35 @@
+field: cd7601ce-e13b-43c2-a3df-12fa583f5075 # Inhalte
+fieldLayouts:
+  81ed4327-3147-4ed2-93eb-b6f7feeeefff:
+    tabs:
+      -
+        elements:
+          -
+            fieldUid: 29307db4-f5d0-4573-9d9e-80c6cdc2373b # Abschnitt
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Content
+        sortOrder: 1
+fields:
+  29307db4-f5d0-4573-9d9e-80c6cdc2373b: # Abschnitt
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: abschnitt
+    instructions: ''
+    name: Abschnitt
+    searchable: true
+    settings:
+      contentTable: '{{%matrixcontent_abschnitt}}'
+      maxBlocks: ''
+      minBlocks: ''
+      propagationKeyFormat: null
+      propagationMethod: all
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Matrix

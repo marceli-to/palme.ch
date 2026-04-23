@@ -1,0 +1,244 @@
+{% extends "_layout" %}
+
+{% block content %}
+
+    {% include '_header.html' %}
+
+    <div class="section">
+        <div class="container">
+            <div class="container-inner">
+                <h1 class="page-title text-green">{{ entry.title }}</h1>
+                {{ entry.einleitungstext }}
+
+				{% if craft.app.request.getQueryParam('success') == 1 %}
+				<div class="alert alert-success" role="alert">
+					{% if entry.bestaetigungstext %}
+						{{ entry.bestaetigungstext }}
+					{% else %}
+						{{ bestellformulare.bestaetigungstext }}
+					{% endif %}
+				</div>
+				{% endif %}
+			</div>
+        </div>
+    </div>
+
+{% set form = craft.freeform.form('bestellformular', {
+    class: 'order-form',
+    dynamicNotification: { recipients: entry.eMailAdresse, template: "bestellung.twig" },
+    overrideValues: { formular: entry.title },
+    submitClass: "btn btn-red text-uppercase",
+    returnUrl: siteUrl ~ "bestellformulare/" ~ craft.app.request.getSegment(2) ~ "?success=1",
+    submissionToken: submissionToken|default(null),
+}) %}
+
+
+    <script>
+      var form = document.querySelector('[data-id="{{ form.anchor }}"]');
+      if (form) {
+        form.addEventListener("freeform-ready", function (event) {
+          var freeform = event.target.freeform;
+
+          freeform.setOption("errorClassBanner", ["alert", "alert-danger", "errors"]);
+          freeform.setOption("errorClassList", ["help-block", "errors", "invalid-feedback"]);
+          freeform.setOption("errorClassField", ["is-invalid", "has-error"]);
+          freeform.setOption("successClassBanner", ["alert", "alert-success", "form-success"]);
+        })
+      }
+    </script>
+
+
+    <div class="section pt-0">
+        <div class="container">
+            <div class="container-inner">
+
+                {# Display a tip for forms with submit limit setting enabled #}
+                {% if form.limitFormSubmissions %}
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <div class="alert alert-warning">
+                                <h5 class="alert-heading">Please note...</h5>
+                                <p class="mb-0">
+                                    You currently have a the user submit limit setting enabled (<i>{% if form.limitFormSubmissions == "ip_cookie" %}IP/Cookie combo{% else %}Cookie only{% endif %}</i>) for this form.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                {% endif %}
+
+                {% if form.hasErrors %}
+                    <div class="row" style="padding-bottom:0px;">
+                        <div class="col-lg-12">
+                            <div class="alert alert-danger">
+                                Die Bestellung konnte nicht versendet werden. Bitte überprüfen Sie Ihre Eingabe.
+                                {% if form.errors|length %}
+                                    <ul class="mb-0">
+                                    {% for error in form.errors %}
+                                        <li>{{ error }}</li>
+                                    {% endfor %}
+                                    </ul>
+                                {% endif %}
+                            </div>
+                        </div>
+                    </div>
+                {% endif %}
+
+                <h2 class="section-title text-green">Bestellung</h2>
+                {{ form.renderTag }}
+
+                    <div class="row mb-2">
+                        <div class="col-lg-6 d-none d-lg-flex">
+                            <label>Sorte</label>
+                        </div>
+
+                        <div class="col-lg-6 d-none d-lg-block">
+                            <div class="row">
+                                <div class="col-lg-4">
+                                    <label>Anzahl</label>
+                                </div>
+
+                                <div class="col-lg-3">
+                                    <label>CHF</label>
+                                </div>
+
+                                <div class="col-lg-5">
+                                    <label>Artikel hinzufügen</label>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="row order-form-repeatable">
+                        <div class="col-lg-6">
+                            <div class="form-group">
+                                <label class="d-lg-none">Bezeichnung</label>
+                                <select class="custom-select custom-select-product" name="bestellung[0][0]">
+                                    {% for produkt in entry.produkte %}
+                                    <option value="{{ produkt.bezeichnung }}" data-price="{{ produkt.preisProEinheitOhneChf }}">{{ produkt.bezeichnung }}</option>
+                                    {% endfor %}
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="row">
+                                <div class="col-lg-4">
+                                    <div class="form-group">
+                                        <label class="d-lg-none">{{ entry.einheit }}</label>
+                                        <select class="custom-select custom-select-quantity" name="bestellung[0][1]">
+                                            {% for i in 1..100 %}
+                                                <option value="{{ i }}">{{ i }}</option>
+                                            {% endfor %}
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-3">
+                                    <div class="form-group">
+                                        <label class="d-lg-none">CHF</label>
+                                        <input type="hidden" class="form-control-price" value="{{ entry.produkte[0].preisProEinheitOhneChf }}" name="bestellung[0][2]">
+                                        <label class="form-control-plaintext form-control-price-view">{{ entry.produkte[0].preisProEinheitOhneChf }}</label>
+                                    </div>
+                                </div>
+
+                                <div class="col-lg-5">
+                                    <div class="form-group">
+                                        <label class="d-lg-none">Artikel hinzufügen</label>
+                                        <button type="button" class="btn btn-outline-dark btn-repeater"></button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <h2 class="section-title text-green mt-80px">Personalien</h2>
+
+                    <div class="row mb-4">
+                        <div class="col-lg-6">
+                            <div class="form-group">
+                                <label>Firma / Verein / Schule</label>
+                                <input type="text" class="form-control" name="firma">
+                            </div>
+
+                            <div class="row">
+                                <div class="col-4">
+                                    <div class="form-group">
+                                        <label>Anrede</label>
+                                        <select class="custom-select" name="anrede">
+                                            <option value="Herr">Herr</option>
+                                            <option value="Frau">Frau</option>
+                                        </select>
+                                    </div>
+                                </div>
+
+                                <div class="col-8">
+                                    <div class="form-group">
+                                        <label>Vorname / Name*</label>
+                                        <input type="text" class="form-control" name="vornameName" required="">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label>Strasse*</label>
+                                <input type="text" class="form-control" name="strasse" required="">
+                            </div>
+
+                            <div class="row">
+                                <div class="col-4">
+                                    <div class="form-group">
+                                        <label>PLZ*</label>
+                                        <input type="text" class="form-control" name="plz" required="">
+                                    </div>
+                                </div>
+
+                                <div class="col-8">
+                                    <div class="form-group">
+                                        <label>Ort*</label>
+                                        <input type="text" class="form-control" name="ort" required="">
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="order-form-note">
+                                {{ entry.textFuerGruenenKreis }}
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="row">
+                        <div class="col-lg-6">
+                            <div class="form-group">
+                                <label>Telefon*</label>
+                                <input type="text" class="form-control" name="telefon" required="">
+                            </div>
+
+                            <div class="form-group">
+                                <label>E-Mail*</label>
+                                <input type="email" class="form-control" name="email" required="">
+                            </div>
+
+                            <div class="form-group">
+                                <label>Bemerkungen</label>
+                                <textarea class="form-control" name="message" rows="5"></textarea>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6">
+                            <div class="form-group">
+                                <label>Abholtermin im {{ entry.abholort }}*</label>
+                                <input type="date" class="form-control" name="abholtermin" required="">
+                            </div>
+
+                            <div class="order-form-submit-btn">
+                                <button data-submit-button="1" type="submit" name="form_page_submit" class="btn btn-ui-outline">Bestellung senden</button>
+                            </div>
+                        </div>
+                    </div>
+                {{ form.renderClosingTag }}
+            </div>
+        </div>
+    </div>
+
+{% endblock %}

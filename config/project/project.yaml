@@ -1,0 +1,469 @@
+dateModified: 1776953353
+elementSources:
+  craft\elements\Entry:
+    -
+      key: '*'
+      tableAttributes:
+        - section
+        - postDate
+        - expiryDate
+        - author
+        - link
+      type: native
+    -
+      heading: Hauptseiten
+      type: heading
+    -
+      key: 'single:86795702-5c70-4abe-820d-7ec99f9ad22a' # Home
+      tableAttributes:
+        - postDate
+        - expiryDate
+        - author
+        - link
+        - dateUpdated
+      type: native
+    -
+      key: 'section:4774020a-a8fd-47c3-a6ff-b466e8638a85' # Palme
+      tableAttributes:
+        - author
+        - link
+        - dateUpdated
+      type: native
+    -
+      key: 'section:aef4aa79-03cd-49ac-b5bf-c661fc9d1e16' # Produkte & Dienstleistungen
+      tableAttributes:
+        - postDate
+        - expiryDate
+        - author
+        - link
+        - dateUpdated
+      type: native
+    -
+      key: 'section:04116e55-50b4-4b3c-879e-4f91995fc742' # Wohnen & Arbeiten
+      tableAttributes:
+        - postDate
+        - expiryDate
+        - author
+        - link
+        - dateUpdated
+      type: native
+    -
+      key: 'single:b29c3cf2-8699-452f-9c81-4a0452e17b6b' # Palmino
+      tableAttributes:
+        - postDate
+        - expiryDate
+        - author
+        - link
+        - dateUpdated
+      type: native
+    -
+      heading: Nebenseiten
+      type: heading
+    -
+      key: 'section:57097925-6551-4ffb-9c2e-19f12b8bab3b' # Aktuell
+      type: native
+    -
+      key: 'single:35491495-7ae0-4845-b2da-c14fe9c88e08' # Stellen & Wohnplätze
+      type: native
+    -
+      key: 'single:245b021c-0d84-4f1e-92db-80c902603fad' # Kontakt
+      type: native
+    -
+      key: 'single:60385232-b038-48bc-aa50-e071e1483e94' # Spenden
+      type: native
+    -
+      key: 'single:d6b6b28a-1972-496d-b07c-c49dc4793890' # Impressum
+      type: native
+    -
+      key: 'single:cca7e216-ee5f-4278-a1ed-7192e2f186bf' # Datenschutz
+      type: native
+    -
+      heading: 'Gemeinsame Inhalte'
+      type: heading
+    -
+      key: 'section:53bbfd63-ccab-4fe6-812b-2d972d6590aa' # Grüne Balken
+      tableAttributes:
+        - postDate
+        - expiryDate
+        - author
+        - link
+        - dateUpdated
+      type: native
+    -
+      key: 'section:9c7ccc43-0490-4900-8c1a-31f56f7644fd' # Bestellformulare
+      tableAttributes:
+        - postDate
+        - expiryDate
+        - author
+        - link
+      type: native
+email:
+  fromEmail: info@palme.ch
+  fromName: palme.ch
+  replyToEmail: null
+  template: ''
+  transportSettings:
+    command: ''
+  transportType: craft\mail\transportadapters\Sendmail
+fs:
+  aktuelles:
+    hasUrls: true
+    name: Aktuelles
+    settings:
+      bucket: $OBJECT_STORAGE_BUCKET
+      endpoint: $OBJECT_STORAGE_SERVER
+      expires: ''
+      keyId: $OBJECT_STORAGE_KEY
+      region: $OBJECT_STORAGE_REGION
+      secret: $OBJECT_STORAGE_SECRET
+      subfolder: aktuelles
+    type: fortrabbit\ObjectStorage\Fs
+    url: $CDN_URL
+  bilder:
+    hasUrls: true
+    name: Bilder
+    settings:
+      bucket: $OBJECT_STORAGE_BUCKET
+      endpoint: $OBJECT_STORAGE_SERVER
+      expires: ''
+      keyId: $OBJECT_STORAGE_KEY
+      region: $OBJECT_STORAGE_REGION
+      secret: $OBJECT_STORAGE_SECRET
+      subfolder: bilder
+    type: fortrabbit\ObjectStorage\Fs
+    url: $CDN_URL
+  downloads:
+    hasUrls: true
+    name: Downloads
+    settings:
+      bucket: $OBJECT_STORAGE_BUCKET
+      endpoint: $OBJECT_STORAGE_SERVER
+      expires: ''
+      keyId: $OBJECT_STORAGE_KEY
+      region: $OBJECT_STORAGE_REGION
+      secret: $OBJECT_STORAGE_SECRET
+      subfolder: downloads
+    type: fortrabbit\ObjectStorage\Fs
+    url: $CDN_URL
+  header:
+    hasUrls: true
+    name: Header
+    settings:
+      bucket: $OBJECT_STORAGE_BUCKET
+      endpoint: $OBJECT_STORAGE_SERVER
+      expires: ''
+      keyId: $OBJECT_STORAGE_KEY
+      region: $OBJECT_STORAGE_REGION
+      secret: $OBJECT_STORAGE_SECRET
+      subfolder: header
+    type: fortrabbit\ObjectStorage\Fs
+    url: $CDN_URL
+  icons:
+    hasUrls: true
+    name: Icons
+    settings:
+      bucket: $OBJECT_STORAGE_BUCKET
+      endpoint: $OBJECT_STORAGE_SERVER
+      expires: ''
+      keyId: $OBJECT_STORAGE_KEY
+      region: $OBJECT_STORAGE_REGION
+      secret: $OBJECT_STORAGE_SECRET
+      subfolder: icons
+    type: fortrabbit\ObjectStorage\Fs
+    url: $CDN_URL
+  videos:
+    hasUrls: true
+    name: Videos
+    settings:
+      bucket: $OBJECT_STORAGE_BUCKET
+      endpoint: $OBJECT_STORAGE_SERVER
+      expires: ''
+      keyId: $OBJECT_STORAGE_KEY
+      region: $OBJECT_STORAGE_REGION
+      secret: $OBJECT_STORAGE_SECRET
+      subfolder: videos
+    type: fortrabbit\ObjectStorage\Fs
+    url: $CDN_URL
+meta:
+  __names__:
+    0adcc079-0119-4212-9374-8952e0073adf: 'Textblock mit Bild' # Textblock mit Bild
+    0d945e0f-34b6-46b8-9a53-b55a738f1179: Telefon # Telefon
+    0f91417b-e2f2-4140-8858-e910336d89d7: Link-Ziel # Link-Ziel
+    0fc03f0a-2d0a-47ad-9e64-ea79b6a68c7e: Globals # Globals
+    1b4f84d5-aa24-4a2b-9ee1-cad1b2d7195d: Bestellformulare # Bestellformulare
+    1d631681-ba46-44b8-9fa4-6881992c1105: Einheit # Einheit
+    1f669904-08a2-4628-bb8c-dfbcbed62666: 'Organ / Abteilung' # Organ / Abteilung
+    02b760bc-e45e-4949-823e-46dc02df97a9: 'Wohnen & Arbeiten' # Wohnen & Arbeiten
+    2c1d9033-c8db-4de7-8e2d-1c5cd880a42e: 'Icon verlinkt mit' # Icon verlinkt mit
+    2da08c85-811f-47a7-a331-84065b487076: Allgemein # Allgemein
+    3b1c00f4-8a98-46c7-aadf-b80c9e99caa4: 'Auflistung Unterseiten' # Auflistung Unterseiten
+    3c27bb57-8e2e-4310-bab8-fe952ec6ce91: Bild # Bild
+    3c306967-8c6d-4fbb-9ce9-61a88bf29724: Palmino # Palmino
+    3d9f0700-7680-4a49-a1f0-9f799c0241f5: Home # Home
+    3efb4582-2bac-413d-a83c-c1bb159cc897: 'Kategorie / Titel' # Kategorie / Titel
+    3f6b2a53-f9bb-40bb-bd83-6d9f91b1b54b: Textblock # Textblock
+    3f79aa1d-58a0-409c-829e-eaf624f8f897: Bild-Balken # Bild-Balken
+    4d12b05d-f429-4663-b482-77c6c9b84d06: Aktuell # Aktuell
+    4ea925e6-232b-475c-9ab1-7a3725c0939a: Lightbox # Lightbox
+    4efdff4f-5976-4529-878e-38c9a8ab0ecc: Image-Film # Image-Film
+    4f8ca416-a66e-4e6c-b6f0-c79110831972: Titel # Titel
+    5fde52f3-136d-4b82-b7de-08a143256887: Bestätigungstext # Bestätigungstext
+    06a13fa2-d391-4bf7-a0d5-a8265685a0e7: Textblock # Textblock
+    6ae3c733-2326-4f39-9fda-8efaddb9359d: 'Icon für Navigation' # Icon für Navigation
+    6b28a7b1-80b8-4373-bb88-8cf7dd1a26bf: 'Kategorie / Titel' # Kategorie / Titel
+    6d01e7bf-90d9-4bc5-a600-73a63abe5643: 'Auflistung News' # Auflistung News
+    6f186a50-c08d-444b-bb4d-1f70aa32c354: Bild # Bild
+    6f853bac-9afa-42d2-9ad1-7726b77ad899: Produkte # Produkte
+    7a768f5f-e663-4323-b650-17690049fb9c: Header # Header
+    7b553157-13f4-4879-8583-cb0879b24bfb: Team # Team
+    7c70b204-6738-43cd-9bdb-5201d632e90f: Text # Text
+    7df64cb5-a3f2-4df1-a1e6-5dfb8a92476f: Bild # Bild
+    8ae8a42b-4e69-493c-93e7-fd01975c059e: 'Spalte hinzufügen' # Spalte hinzufügen
+    8b80f484-e0a6-4433-a9a6-e50bf58e4985: E-Mail # E-Mail
+    8f74cd16-5ae1-45f5-b5be-640889a61b0e: Textblock # Textblock
+    9ac3114c-0007-4468-9ed9-1b2a7b26d334: Video # Video
+    9c7ccc43-0490-4900-8c1a-31f56f7644fd: Bestellformulare # Bestellformulare
+    9cca490c-f472-4af0-9370-3adc5b91cf6a: 'Produkte & Dienstleistungen' # Produkte & Dienstleistungen
+    9d2ab402-0e23-430a-9838-acefa96c8b88: Formulare # Formulare
+    9f72e2db-8683-4f54-a508-611c22efd60e: Inhalte # Inhalte
+    10e0a345-2c4b-4b59-9c9b-de45f2cade3c: 'Vorname / Name' # Vorname / Name
+    13eb8dd3-d12f-43b9-840c-ee7480e623f1: Einleitungstext # Einleitungstext
+    19e63dc2-bd7d-4219-9638-ffdcac42b529: Link # Link
+    20fddf54-01ab-4172-b137-8dadfdcac154: 'Auflistung Unterseiten' # Auflistung Unterseiten
+    38e77d02-ae3d-4af7-a861-392ba6efc38d: SEO # SEO
+    44fc723e-10b6-440f-9204-ad14a6efdd52: 'Anzahl Beiträge' # Anzahl Beiträge
+    47f481d8-7f40-4da7-b066-837ca947cda6: Team # Team
+    49c356c9-8f47-4956-892b-64b18ba6100d: E-Mail # E-Mail
+    51e2d8b5-b1e2-4fc9-8c8e-e58f297773c8: Downloads # Downloads
+    53bbfd63-ccab-4fe6-812b-2d972d6590aa: 'Grüne Balken' # Grüne Balken
+    54ca20ed-5070-45e6-a5c5-78ac8e7d62fa: Bild # Bild
+    55b60248-b91d-4344-b0fb-57bcd16f8b0b: Aktuelles # Aktuelles
+    56f7acc6-7112-447b-89c0-f5d121f0ef2e: Meilensteine # Meilensteine
+    61fd7b7d-2d0a-4c49-8c13-5bf1190e689b: Dateien # Dateien
+    62a91033-019d-4655-8968-5816238e09c0: 'Standardmässig aufgeklappt?' # Standardmässig aufgeklappt?
+    68c09035-5b95-44b9-af74-687f2c76a6ec: Palmino # Palmino
+    68f9f440-d475-4f19-82d1-53fdbc89de26: 'Aktuell im Palmino' # Aktuell im Palmino
+    79e0e6b3-fd1d-427c-a1c3-19066d1a347e: 'Standardmässig aufgeklappt?' # Standardmässig aufgeklappt?
+    90bf0776-f5c8-4376-aa51-75c1319cbc33: Bild-Balken # Bild-Balken
+    93b9b11c-56a5-4891-b26b-c7be837af619: 'Anzahl Produkte' # Anzahl Produkte
+    96d35940-d702-42f1-adef-950ab3ccffbf: Balken # Balken
+    161c3dec-93fc-4c72-a351-35d10c77d14c: Titel # Titel
+    173ddf84-7b90-421c-b1a4-9a709b3da349: Titel # Titel
+    211f0d20-5437-463f-8f0d-1405ad85733a: Titel # Titel
+    245b021c-0d84-4f1e-92db-80c902603fad: Kontakt # Kontakt
+    320a1a12-21b3-410d-b4b6-f6f4974aa9ab: Gallerie # Gallerie
+    430efe62-56b8-41ab-bc40-466a1375f0ed: 'Organ / Abteilung' # Organ / Abteilung
+    557e5b8a-ce54-46d5-a431-2e5613c587a0: Ostendis-Integration # Ostendis-Integration
+    674abe59-d8af-4cbd-a39b-af74b9812097: Bereiche # Bereiche
+    698c307d-9f2c-4d28-b152-932031bc35b4: 'Bild lg-6' # Bild lg-6
+    760efe8a-4bf8-4fff-bfb9-79d72f722285: Adresse # Adresse
+    836f24d4-75b5-461e-a961-64748a8b9327: Bestellformulare # Bestellformulare
+    888ed94c-cdfb-49ce-8a75-de3a0d2b35a7: Downloads # Downloads
+    921b60e2-1794-43c7-a95c-538cd6c4d3f9: Spalten # Spalten
+    984b4ec1-1d74-4054-ab19-13ebeee82fe6: Funktion # Funktion
+    2441b186-05e1-45df-bbf9-4929d4dbc929: Elemente # Elemente
+    2719d54b-dedb-4dc7-a559-42dbb0be5122: Bilder # Bilder
+    04116e55-50b4-4b3c-879e-4f91995fc742: 'Wohnen & Arbeiten' # Wohnen & Arbeiten
+    4324c40a-b39b-4628-9d06-b79e136d94f3: 'Nur Bearbeitung' # Nur Bearbeitung
+    005087c6-5a28-4285-87d2-83641c907f05: 'Kategorie / Titel' # Kategorie / Titel
+    6444c1e2-c21b-46de-8389-5294646fadbf: Palmino # Palmino
+    009605de-f554-4240-8f9e-320864ca87be: Titel # Titel
+    23389c6e-5675-4657-83bf-8c8238135c76: Youtube # Youtube
+    29307db4-f5d0-4573-9d9e-80c6cdc2373b: Abschnitt # Abschnitt
+    48166e99-aff1-4078-80bd-cfdabfe26f85: Bestellformulare # Bestellformulare
+    93641cd8-ffe2-4dfc-ad0c-4567f953ae02: Impressum # Impressum
+    94113ae8-580e-4c65-86ad-5622857f742f: Anker # Anker
+    372219b9-2c95-4fb2-8263-7c0fe11b0a05: Spenden # Spenden
+    611971e9-9680-4a4d-bbbf-7bc04c378fe3: 'Allgemeine Adresse' # Allgemeine Adresse
+    1792167b-3c80-4c16-b146-d8c45dd38b56: Palme # Palme
+    4774020a-a8fd-47c3-a6ff-b466e8638a85: Palme # Palme
+    4936746a-7121-4ea8-b36d-4c7acc084c26: Poster # Poster
+    5104679b-58cd-414f-b9ef-ee4461015ede: Icon # Icon
+    35491495-7ae0-4845-b2da-c14fe9c88e08: 'Stellen & Wohnplätze' # Stellen & Wohnplätze
+    57097925-6551-4ffb-9c2e-19f12b8bab3b: Aktuell # Aktuell
+    58210314-c089-47a6-b635-a85e3d4ef749: 'Text im Headerbild' # Text im Headerbild
+    60385232-b038-48bc-aa50-e071e1483e94: Spenden # Spenden
+    78137416-7466-4eac-98d5-7595d976d578: Inhalt # Inhalt
+    86795702-5c70-4abe-820d-7ec99f9ad22a: Home # Home
+    97957260-03ca-4dcf-8df7-95785b279e6f: 'Text für grünen Kreis' # Text für grünen Kreis
+    a25d8810-4734-4d95-a7d0-1c325a65d6ea: Adressbereich # Adressbereich
+    a613d160-0911-42d0-832a-ee28f0f3803a: 'Freie Plätze' # Freie Plätze
+    a937dc6a-ef57-4811-b8a6-201935148541: Bereich # Bereich
+    ab0b79b9-9e64-4301-a462-13bc1e585b9f: 'Wohnen & Arbeiten' # Wohnen & Arbeiten
+    ace27970-265b-4c9b-982d-cd3b717c5088: Icons # Icons
+    ad432181-2696-438f-9f80-8b09ddc9d8aa: Geschichte # Geschichte
+    adb23a3d-5fcf-4a4f-8771-e6d2d28965fd: 'Freie Plätze' # Freie Plätze
+    ae8c90d9-6fc4-4972-8a00-d81ed8fd71f5: Bild # Bild
+    aef4aa79-03cd-49ac-b5bf-c661fc9d1e16: 'Produkte & Dienstleistungen' # Produkte & Dienstleistungen
+    b0e7760f-9bdc-4718-b119-375141c93652: Datenschutz # Datenschutz
+    b5cb451a-8d69-4b22-b209-504913826a9c: palme.ch # palme.ch
+    b29c3cf2-8699-452f-9c81-4a0452e17b6b: Palmino # Palmino
+    b48ae047-72e3-4792-9352-f3c79445ae19: Tabelle # Tabelle
+    b351f9a8-3ff8-429d-ba9a-1e6bed3883eb: 'Public Schema' # Public Schema
+    b1385837-74cf-47a6-8ea3-9cd3e3652bcb: Textblock # Textblock
+    baf69572-9310-48bd-be7e-7bda25457606: 'Grüner Balken' # Grüner Balken
+    bc41785c-4eba-4e49-9e2e-bac901cff543: Bestellformulare # Bestellformulare
+    bcd76054-a284-4fd5-afd9-b89e494036f0: 'Spalte verlinkt mit' # Spalte verlinkt mit
+    be9fb8fb-887d-4021-ab53-ed2893b292b4: Hauptadresse # Hauptadresse
+    c0c755df-ea06-4ce0-80be-56f00a9a0a35: Position # Position
+    c9ecab53-5f9b-4749-9d9b-e2480cb2dbc1: 'Stellen & Wohnplätze' # Stellen & Wohnplätze
+    c4690086-6d5f-49de-bb8b-ad3cf8ef48ff: Titel # Titel
+    ca440dae-ede1-4a06-bb36-4faeae137385: Videos # Videos
+    cc47aa48-40ce-4d8a-b190-7aee23476e07: 'Name Organ / Abteilung' # Name Organ / Abteilung
+    cc670fd6-6b37-486a-8f7a-01e126367aeb: Downloads # Downloads
+    cca7e216-ee5f-4278-a1ed-7192e2f186bf: Datenschutz # Datenschutz
+    cd7601ce-e13b-43c2-a3df-12fa583f5075: Inhalte # Inhalte
+    cdc858f5-ad08-4681-b325-4d2877c98dba: 'Grüne Balken' # Grüne Balken
+    d0d74461-c79a-4c07-adf5-4f75dc9793f5: Textblock # Textblock
+    d1cc5236-1212-4141-9d2a-f62b5fff748a: Header # Header
+    d6b6b28a-1972-496d-b07c-c49dc4793890: Impressum # Impressum
+    d6c58176-ff64-4fad-99bd-1a4f909d012f: Bild # Bild
+    da8b9f0a-2591-42c0-b096-1f6843547dc1: Kontakt # Kontakt
+    dbfd9a59-85f2-4522-9309-d5764be380da: Text # Text
+    dd8d2bfd-58b3-4502-8044-a5243e54e6ed: Video # Video
+    de5e7711-3390-4bc5-9ec7-d2526829a6a2: Aktuelles # Aktuelles
+    de445667-9c14-47d1-a57f-9ed4b2395eed: 'Aktuell im Palmino' # Aktuell im Palmino
+    df425797-fb74-4eb5-a295-3c41400c6572: Titel # Titel
+    e054998c-8d65-4207-9a38-75252c9a3815: 'Titel anzeigen?' # Titel anzeigen?
+    e3d8cd59-470d-4bab-9f64-fd6741ed1bc3: 'PLZ / Ort' # PLZ / Ort
+    e9fb0cc0-719a-4e9b-94c9-dab2aeb5c53c: palme.ch # palme.ch
+    e40ded2c-d66c-4b4d-b922-6b5d8dc054e3: Meilensteine # Meilensteine
+    e86feb19-a04d-4fee-bedf-d29807377fea: Hinweis-Box # Hinweis-Box
+    e272265f-2232-498d-8ba1-f071a6050f5b: Farbe # Farbe
+    e995064f-fdcb-49a6-8e43-45acbb637df0: Teammitglied # Teammitglied
+    ea188389-f435-45e5-a66b-c5d052870fd2: 'Produkte & Dienstleistungen' # Produkte & Dienstleistungen
+    ec19612a-ef72-4ec2-b996-fea5476f174a: Beschreibung # Beschreibung
+    ed5b8327-fe14-473c-9395-d1ce81f96b63: 'E-Mail Adresse' # E-Mail Adresse
+    ee431be6-a6cb-4096-b7d8-4d678de40613: News # News
+    eeb21db9-8444-4167-8de0-941174cd9ae4: Meta-Description # Meta-Description
+    ef5a1cfb-9bac-486b-bffe-b08d7f388709: Titel # Titel
+    efd7523b-da75-4532-b767-f3501b652703: 'Standardmässig aufgeklappt?' # Standardmässig aufgeklappt?
+    f2a176d2-5c56-44ef-a0ef-c3a4e71f890d: Bilder # Bilder
+    f7b326c4-dd69-4aea-ab55-3da0e1ef219e: 'Teaser Text für Übersichtsseite' # Teaser Text für Übersichtsseite
+    f35ba33c-dabe-4014-b6c5-a8aa8970a0ef: Text # Text
+    f86816f0-b56c-4605-adeb-e4ebf753a2ae: Hauptbild # Hauptbild
+    fb87ea9b-0903-4151-a4af-715cc57f7805: Link # Link
+    fca565ad-2bed-48ce-b93b-89caa180f705: Telefon # Telefon
+    fd272556-ec78-4fc3-a1d7-32c365800f38: Autoplay # Autoplay
+    fdd7ad79-29c5-4c8f-836a-ce5d1d6f9b9d: Common # Common
+    fe0e234f-494e-4ac3-9769-7c0114e1b087: Dateien # Dateien
+    fe9159ca-22c4-4f81-be49-16a5133e818e: 'Video ID' # Video ID
+    ff0d8e9f-a0a6-41c0-a627-64c8303dac63: Abholort # Abholort
+plugins:
+  expanded-singles:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.0.0
+    settings:
+      expandSingles: '1'
+      redirectToEntry: '1'
+  fortrabbit-object-storage:
+    edition: standard
+    enabled: true
+    schemaVersion: '2.0'
+  freeform:
+    edition: pro
+    enabled: true
+    licenseKey: 39F4FJYD0BJTVLSDF6STTSK5
+    schemaVersion: 4.2.8
+    settings:
+      ajaxByDefault: ''
+      alertNotificationRecipients: null
+      allowFileTemplateEdit: '1'
+      autoScroll: true
+      autoScrollToErrors: ''
+      badgeType: all
+      blockedEmails: ''
+      blockedEmailsError: 'Invalid Email Address'
+      blockedIpAddresses: ''
+      blockedKeywords: ''
+      blockedKeywordsError: 'Invalid Entry Data'
+      bypassSpamCheckOnLoggedInUsers: false
+      clientDigestFrequency: 1
+      clientDigestRecipients: null
+      customErrorMessage: ''
+      customHoneypotName: ffhpf
+      defaultTemplates: '1'
+      defaultView: dashboard
+      digestFrequency: 1
+      digestOnlyOnProduction: false
+      digestRecipients: null
+      displayFeed: true
+      emailTemplateDefault: files
+      emailTemplateDirectory: _freeform/notifications
+      emailTemplateStorageType: files_database
+      exportHandlesAsNames: false
+      exportLabels: false
+      fieldDisplayOrder: name
+      fillWithGet: ''
+      footerScripts: false
+      formFieldShowOnlyAllowedForms: false
+      formSubmitDisable: ''
+      formSubmitExpiration: ''
+      formTemplateDirectory: null
+      formattingTemplate: flexbox.twig
+      freeformHoneypot: '1'
+      freeformHoneypotEnhancement: ''
+      hideBannerDemo: '1'
+      hideBannerOldFreeform: false
+      minimumSubmitTime: ''
+      pluginName: Bestellungen
+      purgableSpamAgeInDays: '0'
+      purgableSubmissionAgeInDays: '0'
+      purgableUnfinalizedAssetAgeInMinutes: 180
+      recaptchaBehaviour: display_error
+      recaptchaEnabled: false
+      recaptchaErrorMessage: 'Please verify that you are not a robot.'
+      recaptchaKey: null
+      recaptchaLazyLoad: false
+      recaptchaMinScore: 0.5
+      recaptchaSecret: null
+      recaptchaSize: normal
+      recaptchaTheme: light
+      recaptchaType: v2_checkbox
+      rememberPageSubmitOrder: true
+      removeNewlines: ''
+      renderFormHtmlInCpViews: '1'
+      salesforce_client_id: null
+      salesforce_client_secret: null
+      salesforce_password: null
+      salesforce_username: null
+      saveFormSessionLimit: 10
+      saveFormTtl: 30
+      scriptInsertLocation: footer
+      scriptInsertType: pointers
+      sessionContext: payload
+      sessionContextCount: 100
+      sessionContextSecret: ''
+      sessionContextTimeToLiveMinutes: 180
+      sessionEntryMaxCount: 50
+      sessionEntryTTL: 10800
+      showErrorsForBlockedEmails: ''
+      showErrorsForBlockedKeywords: ''
+      showTutorial: ''
+      spamFolderEnabled: ''
+      spamProtectionBehaviour: simulate_success
+      submissionThrottlingCount: ''
+      submissionThrottlingTimeFrame: m
+      successTemplateDirectory: null
+      twigInHtml: true
+      twigInHtmlIsolatedMode: true
+      updateSearchIndexes: true
+  redactor:
+    edition: standard
+    enabled: true
+    schemaVersion: 2.3.0
+  redirect:
+    edition: standard
+    enabled: true
+    schemaVersion: 1.0.5
+  super-table:
+    edition: standard
+    enabled: true
+    schemaVersion: 3.0.0
+system:
+  edition: pro
+  live: true
+  name: palme.ch
+  schemaVersion: 4.17.0.3
+  timeZone: America/Los_Angeles

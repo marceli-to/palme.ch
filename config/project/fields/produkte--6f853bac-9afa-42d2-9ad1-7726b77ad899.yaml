@@ -1,0 +1,58 @@
+columnSuffix: null
+contentColumnType: text
+fieldGroup: 48166e99-aff1-4078-80bd-cfdabfe26f85 # Bestellformulare
+handle: produkte
+instructions: ''
+name: Produkte
+searchable: true
+settings:
+  addRowLabel: 'Zeile hinzufügen'
+  columnType: text
+  columns:
+    __assoc__:
+      -
+        - col1
+        -
+          __assoc__:
+            -
+              - heading
+              - Bezeichnung
+            -
+              - handle
+              - bezeichnung
+            -
+              - width
+              - ''
+            -
+              - type
+              - singleline
+      -
+        - col3
+        -
+          __assoc__:
+            -
+              - heading
+              - 'Preis pro Einheit (ohne CHF)'
+            -
+              - handle
+              - preisProEinheitOhneChf
+            -
+              - width
+              - ''
+            -
+              - type
+              - number
+  defaults:
+    -
+      __assoc__:
+        -
+          - col1
+          - ''
+        -
+          - col3
+          - ''
+  maxRows: ''
+  minRows: ''
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Table

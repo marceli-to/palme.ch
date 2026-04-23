@@ -1,0 +1,56 @@
+field: 29307db4-f5d0-4573-9d9e-80c6cdc2373b # Abschnitt
+fieldLayouts:
+  3b94f2f4-a598-45cf-81b7-52b0e6a660fb:
+    tabs:
+      -
+        elements:
+          -
+            fieldUid: f2a176d2-5c56-44ef-a0ef-c3a4e71f890d # Bilder
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Content
+        sortOrder: 1
+fields:
+  f2a176d2-5c56-44ef-a0ef-c3a4e71f890d: # Bilder
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: bilder
+    instructions: ''
+    name: Bilder
+    searchable: true
+    settings:
+      allowSelfRelations: false
+      allowUploads: true
+      allowedKinds:
+        - image
+      defaultUploadLocationSource: 'volume:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+      defaultUploadLocationSubpath: ''
+      limit: ''
+      localizeRelations: false
+      previewMode: full
+      restrictFiles: '1'
+      selectionLabel: 'Bild hinzufügen'
+      showSiteMenu: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      singleUploadLocationSource: 'volume:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+      singleUploadLocationSubpath: ''
+      source: null
+      sources:
+        - 'volume:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+      targetSiteId: null
+      useSingleFolder: false
+      validateRelatedElements: false
+      viewMode: large
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+handle: gallerie
+name: Gallerie
+sortOrder: 5

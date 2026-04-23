@@ -1,0 +1,161 @@
+field: e995064f-fdcb-49a6-8e43-45acbb637df0 # Teammitglied
+fieldLayouts:
+  4fdfcf28-6cf8-42f2-937e-d6a5fcd5234b:
+    tabs:
+      -
+        elements:
+          -
+            fieldUid: ae8c90d9-6fc4-4972-8a00-d81ed8fd71f5 # Bild
+            instructions: null
+            label: null
+            required: '1'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: 10e0a345-2c4b-4b59-9c9b-de45f2cade3c # Vorname / Name
+            instructions: null
+            label: null
+            required: '1'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: 984b4ec1-1d74-4054-ab19-13ebeee82fe6 # Funktion
+            instructions: null
+            label: null
+            required: '1'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: fca565ad-2bed-48ce-b93b-89caa180f705 # Telefon
+            instructions: null
+            label: null
+            required: '0'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: 49c356c9-8f47-4956-892b-64b18ba6100d # E-Mail
+            instructions: null
+            label: null
+            required: '0'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Content
+        sortOrder: 1
+fields:
+  10e0a345-2c4b-4b59-9c9b-de45f2cade3c: # Vorname / Name
+    columnSuffix: null
+    contentColumnType: text
+    fieldGroup: null
+    handle: vornameName
+    instructions: ''
+    name: 'Vorname / Name'
+    searchable: true
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: ''
+      columnType: null
+      initialRows: '4'
+      multiline: ''
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  49c356c9-8f47-4956-892b-64b18ba6100d: # E-Mail
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: eMail
+    instructions: ''
+    name: E-Mail
+    searchable: true
+    settings:
+      placeholder: ''
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\Email
+  984b4ec1-1d74-4054-ab19-13ebeee82fe6: # Funktion
+    columnSuffix: null
+    contentColumnType: text
+    fieldGroup: null
+    handle: funktion
+    instructions: ''
+    name: Funktion
+    searchable: true
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: ''
+      columnType: null
+      initialRows: '1'
+      multiline: '1'
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  ae8c90d9-6fc4-4972-8a00-d81ed8fd71f5: # Bild
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: bild
+    instructions: ''
+    name: Bild
+    searchable: true
+    settings:
+      allowSelfRelations: false
+      allowUploads: true
+      allowedKinds:
+        - image
+      defaultUploadLocationSource: 'volume:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+      defaultUploadLocationSubpath: ''
+      limit: '1'
+      localizeRelations: false
+      previewMode: full
+      restrictFiles: '1'
+      selectionLabel: 'Bild hinzufügen'
+      showSiteMenu: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      singleUploadLocationSource: 'volume:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+      singleUploadLocationSubpath: team
+      source: null
+      sources: '*'
+      targetSiteId: null
+      useSingleFolder: true
+      validateRelatedElements: false
+      viewMode: list
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+  fca565ad-2bed-48ce-b93b-89caa180f705: # Telefon
+    columnSuffix: null
+    contentColumnType: text
+    fieldGroup: null
+    handle: telefon
+    instructions: ''
+    name: Telefon
+    searchable: true
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: ''
+      columnType: null
+      initialRows: '4'
+      multiline: ''
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText

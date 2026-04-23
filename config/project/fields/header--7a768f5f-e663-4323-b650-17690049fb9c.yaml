@@ -1,0 +1,20 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: fdd7ad79-29c5-4c8f-836a-ce5d1d6f9b9d # Common
+handle: header
+instructions: ''
+name: Header
+searchable: true
+settings:
+  contentTable: '{{%stc_header}}'
+  fieldLayout: table
+  maxRows: ''
+  minRows: ''
+  placeholderKey: null
+  propagationKeyFormat: null
+  propagationMethod: all
+  selectionLabel: ''
+  staticField: '1'
+translationKeyFormat: null
+translationMethod: site
+type: verbb\supertable\fields\SuperTableField

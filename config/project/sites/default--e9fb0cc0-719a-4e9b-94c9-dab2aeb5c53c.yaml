@@ -1,0 +1,9 @@
+baseUrl: '@web'
+enabled: true
+handle: default
+hasUrls: true
+language: de
+name: palme.ch
+primary: true
+siteGroup: b5cb451a-8d69-4b22-b209-504913826a9c # palme.ch
+sortOrder: 1

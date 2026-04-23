@@ -1,0 +1,100 @@
+field: 29307db4-f5d0-4573-9d9e-80c6cdc2373b # Abschnitt
+fieldLayouts:
+  1bcc9ca5-96ea-4b84-9a8d-653b915756fa:
+    tabs:
+      -
+        elements:
+          -
+            fieldUid: 9ac3114c-0007-4468-9ed9-1b2a7b26d334 # Video
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: 4936746a-7121-4ea8-b36d-4c7acc084c26 # Poster
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Content
+        sortOrder: 1
+fields:
+  9ac3114c-0007-4468-9ed9-1b2a7b26d334: # Video
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: video
+    instructions: ''
+    name: Video
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      allowUploads: true
+      allowedKinds:
+        - video
+      defaultUploadLocationSource: 'volume:ca440dae-ede1-4a06-bb36-4faeae137385' # Videos
+      defaultUploadLocationSubpath: ''
+      limit: '1'
+      localizeRelations: false
+      previewMode: full
+      restrictFiles: '1'
+      selectionLabel: 'Video hinzufügen'
+      showSiteMenu: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      singleUploadLocationSource: 'volume:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+      singleUploadLocationSubpath: ''
+      source: null
+      sources:
+        - 'volume:de5e7711-3390-4bc5-9ec7-d2526829a6a2' # Aktuelles
+        - 'volume:ca440dae-ede1-4a06-bb36-4faeae137385' # Videos
+      targetSiteId: null
+      useSingleFolder: false
+      validateRelatedElements: false
+      viewMode: list
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+  4936746a-7121-4ea8-b36d-4c7acc084c26: # Poster
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: poster
+    instructions: 'Optional: Bild, welches angezeigt wird, bevor das Video abgespielt wird. Ohne Bild ist der Player schwarz mit einem Play-Button.'
+    name: Poster
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      allowUploads: true
+      allowedKinds:
+        - image
+      defaultUploadLocationSource: 'volume:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+      defaultUploadLocationSubpath: ''
+      limit: '1'
+      localizeRelations: false
+      previewMode: thumbs
+      restrictFiles: '1'
+      selectionLabel: 'Poster hinzufügen'
+      showSiteMenu: false
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      singleUploadLocationSource: 'volume:ca440dae-ede1-4a06-bb36-4faeae137385' # Videos
+      singleUploadLocationSubpath: thumbnails
+      source: null
+      sources: '*'
+      targetSiteId: null
+      useSingleFolder: true
+      validateRelatedElements: false
+      viewMode: list
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+handle: video
+name: Video
+sortOrder: 18

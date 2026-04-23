@@ -1,0 +1,100 @@
+fieldLayouts:
+  7582e643-c321-4435-916d-7a9d7fdc5ec3:
+    tabs:
+      -
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            id: null
+            instructions: null
+            label: Title
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            warning: null
+            width: 100
+          -
+            fieldUid: 7a768f5f-e663-4323-b650-17690049fb9c # Header
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: 0f91417b-e2f2-4140-8858-e910336d89d7 # Link-Ziel
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: 94113ae8-580e-4c65-86ad-5622857f742f # Anker
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Allgemein
+        sortOrder: 1
+      -
+        elements:
+          -
+            fieldUid: 6ae3c733-2326-4f39-9fda-8efaddb9359d # Icon für Navigation
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: f7b326c4-dd69-4aea-ab55-3da0e1ef219e # Teaser Text für Übersichtsseite
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Diverses
+        sortOrder: 2
+      -
+        elements:
+          -
+            fieldUid: eeb21db9-8444-4167-8de0-941174cd9ae4 # Meta-Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: SEO
+        sortOrder: 3
+handle: link
+hasTitleField: true
+name: Link
+section: 04116e55-50b4-4b3c-879e-4f91995fc742 # Wohnen & Arbeiten
+sortOrder: 2
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: ''

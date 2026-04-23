@@ -1,0 +1,108 @@
+field: 9f72e2db-8683-4f54-a508-611c22efd60e # Inhalte
+fieldLayouts:
+  61af4795-6660-4f34-9bae-b991333642e3:
+    tabs:
+      -
+        elements:
+          -
+            fieldUid: 6b28a7b1-80b8-4373-bb88-8cf7dd1a26bf # Kategorie / Titel
+            instructions: null
+            label: null
+            required: '0'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: 61fd7b7d-2d0a-4c49-8c13-5bf1190e689b # Dateien
+            instructions: null
+            label: null
+            required: '1'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: 79e0e6b3-fd1d-427c-a1c3-19066d1a347e # Standardmässig aufgeklappt?
+            instructions: null
+            label: null
+            required: '1'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Content
+        sortOrder: 1
+fields:
+  6b28a7b1-80b8-4373-bb88-8cf7dd1a26bf: # Kategorie / Titel
+    columnSuffix: null
+    contentColumnType: text
+    fieldGroup: null
+    handle: kategorieTitel
+    instructions: ''
+    name: 'Kategorie / Titel'
+    searchable: true
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: ''
+      columnType: null
+      initialRows: '4'
+      multiline: ''
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  61fd7b7d-2d0a-4c49-8c13-5bf1190e689b: # Dateien
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: dateien
+    instructions: ''
+    name: Dateien
+    searchable: true
+    settings:
+      allowSelfRelations: false
+      allowUploads: true
+      allowedKinds: null
+      defaultUploadLocationSource: 'volume:51e2d8b5-b1e2-4fc9-8c8e-e58f297773c8' # Downloads
+      defaultUploadLocationSubpath: ''
+      limit: ''
+      localizeRelations: false
+      previewMode: full
+      restrictFiles: ''
+      selectionLabel: ''
+      showSiteMenu: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      singleUploadLocationSource: 'volume:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+      singleUploadLocationSubpath: ''
+      source: null
+      sources:
+        - 'volume:51e2d8b5-b1e2-4fc9-8c8e-e58f297773c8' # Downloads
+      targetSiteId: null
+      useSingleFolder: false
+      validateRelatedElements: false
+      viewMode: list
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+  79e0e6b3-fd1d-427c-a1c3-19066d1a347e: # Standardmässig aufgeklappt?
+    columnSuffix: null
+    contentColumnType: boolean
+    fieldGroup: null
+    handle: standardmaessigAufgeklappt
+    instructions: 'Soll die Auflistung standardmässig sichtbar/aufgeklappt sein?'
+    name: 'Standardmässig aufgeklappt?'
+    searchable: true
+    settings:
+      default: false
+      offLabel: null
+      onLabel: null
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\Lightswitch
+handle: downloads
+name: Downloads
+sortOrder: 5

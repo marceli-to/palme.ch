@@ -1,0 +1,19 @@
+fieldLayouts:
+  589a3fe8-1231-416e-b890-88d5f7c46721:
+    tabs:
+      -
+        elements:
+          -
+            fieldUid: a613d160-0911-42d0-832a-ee28f0f3803a # Freie Plätze
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Inhalt
+        sortOrder: 1
+handle: freiePlaetze
+name: 'Freie Plätze'
+sortOrder: 4

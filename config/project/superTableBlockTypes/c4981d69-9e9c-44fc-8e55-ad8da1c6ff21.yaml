@@ -1,0 +1,81 @@
+field: 7a768f5f-e663-4323-b650-17690049fb9c # Header
+fieldLayouts:
+  fa71fabc-d0e9-4342-9442-5d4526e0dd7a:
+    tabs:
+      -
+        elements:
+          -
+            fieldUid: 3c27bb57-8e2e-4310-bab8-fe952ec6ce91 # Bild
+            instructions: null
+            label: null
+            required: '0'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: 58210314-c089-47a6-b635-a85e3d4ef749 # Text im Headerbild
+            instructions: null
+            label: null
+            required: '0'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Content
+        sortOrder: 1
+fields:
+  3c27bb57-8e2e-4310-bab8-fe952ec6ce91: # Bild
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: bild
+    instructions: ''
+    name: Bild
+    searchable: true
+    settings:
+      allowSelfRelations: false
+      allowUploads: true
+      allowedKinds:
+        - image
+      defaultUploadLocationSource: 'volume:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+      defaultUploadLocationSubpath: ''
+      limit: '1'
+      localizeRelations: false
+      previewMode: full
+      restrictFiles: '1'
+      selectionLabel: 'Bild hinzufügen'
+      showSiteMenu: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      singleUploadLocationSource: 'volume:d1cc5236-1212-4141-9d2a-f62b5fff748a' # Header
+      singleUploadLocationSubpath: ''
+      source: null
+      sources: '*'
+      targetSiteId: null
+      useSingleFolder: true
+      validateRelatedElements: false
+      viewMode: large
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+  58210314-c089-47a6-b635-a85e3d4ef749: # Text im Headerbild
+    columnSuffix: null
+    contentColumnType: text
+    fieldGroup: null
+    handle: textImHeaderbild
+    instructions: ''
+    name: 'Text im Headerbild'
+    searchable: true
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: ''
+      columnType: null
+      initialRows: '4'
+      multiline: ''
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText

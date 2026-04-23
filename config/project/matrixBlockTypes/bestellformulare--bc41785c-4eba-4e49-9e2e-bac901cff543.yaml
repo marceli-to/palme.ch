@@ -1,0 +1,97 @@
+field: 29307db4-f5d0-4573-9d9e-80c6cdc2373b # Abschnitt
+fieldLayouts:
+  8f8682e6-696c-4c6f-a69e-4406260fc9df:
+    tabs:
+      -
+        elements:
+          -
+            fieldUid: 005087c6-5a28-4285-87d2-83641c907f05 # Kategorie / Titel
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: 9d2ab402-0e23-430a-9838-acefa96c8b88 # Formulare
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: 62a91033-019d-4655-8968-5816238e09c0 # Standardmässig aufgeklappt?
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Content
+        sortOrder: 1
+fields:
+  9d2ab402-0e23-430a-9838-acefa96c8b88: # Formulare
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: formulare
+    instructions: ''
+    name: Formulare
+    searchable: true
+    settings:
+      allowSelfRelations: false
+      limit: ''
+      localizeRelations: false
+      selectionLabel: 'Formular hinzufügen'
+      showSiteMenu: true
+      source: null
+      sources:
+        - 'section:9c7ccc43-0490-4900-8c1a-31f56f7644fd' # Bestellformulare
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: null
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Entries
+  62a91033-019d-4655-8968-5816238e09c0: # Standardmässig aufgeklappt?
+    columnSuffix: null
+    contentColumnType: boolean
+    fieldGroup: null
+    handle: standardmaessigAufgeklappt
+    instructions: 'Soll die Auflistung standardmässig sichtbar/aufgeklappt sein?'
+    name: 'Standardmässig aufgeklappt?'
+    searchable: true
+    settings:
+      default: false
+      offLabel: null
+      onLabel: null
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\Lightswitch
+  005087c6-5a28-4285-87d2-83641c907f05: # Kategorie / Titel
+    columnSuffix: null
+    contentColumnType: text
+    fieldGroup: null
+    handle: kategorieTitel
+    instructions: 'Beschriftung der grauen Fläche - nur nötig bei mehreren Kategorien (z.B. "Bäckerei", "Gärtnerei")'
+    name: 'Kategorie / Titel'
+    searchable: true
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: ''
+      columnType: null
+      initialRows: '4'
+      multiline: ''
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+handle: bestellformulare
+name: Bestellformulare
+sortOrder: 14

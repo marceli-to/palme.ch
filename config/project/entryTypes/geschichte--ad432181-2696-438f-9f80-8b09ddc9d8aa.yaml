@@ -1,0 +1,91 @@
+fieldLayouts:
+  3f1912e0-0fd4-4d41-b593-eda1dbd99f9b:
+    tabs:
+      -
+        elements:
+          -
+            autocapitalize: true
+            autocomplete: false
+            autocorrect: true
+            class: null
+            disabled: false
+            id: null
+            instructions: null
+            label: Title
+            max: null
+            min: null
+            name: null
+            orientation: null
+            placeholder: null
+            readonly: false
+            requirable: false
+            size: null
+            step: null
+            tip: null
+            title: null
+            type: craft\fieldlayoutelements\entries\EntryTitleField
+            warning: null
+            width: 100
+          -
+            fieldUid: 7a768f5f-e663-4323-b650-17690049fb9c # Header
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: cd7601ce-e13b-43c2-a3df-12fa583f5075 # Inhalte
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Allgemein
+        sortOrder: 1
+      -
+        elements:
+          -
+            fieldUid: 6ae3c733-2326-4f39-9fda-8efaddb9359d # Icon für Navigation
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: f7b326c4-dd69-4aea-ab55-3da0e1ef219e # Teaser Text für Übersichtsseite
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Diverses
+        sortOrder: 2
+      -
+        elements:
+          -
+            fieldUid: eeb21db9-8444-4167-8de0-941174cd9ae4 # Meta-Description
+            instructions: null
+            label: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: SEO
+        sortOrder: 3
+handle: geschichte
+hasTitleField: true
+name: Geschichte
+section: 4774020a-a8fd-47c3-a6ff-b466e8638a85 # Palme
+sortOrder: 3
+titleFormat: null
+titleTranslationKeyFormat: null
+titleTranslationMethod: ''

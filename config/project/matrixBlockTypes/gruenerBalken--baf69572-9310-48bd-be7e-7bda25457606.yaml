@@ -1,0 +1,44 @@
+field: 29307db4-f5d0-4573-9d9e-80c6cdc2373b # Abschnitt
+fieldLayouts:
+  fe6122c7-f3e0-4622-9ef9-1ad7b91a8a4b:
+    tabs:
+      -
+        elements:
+          -
+            fieldUid: 96d35940-d702-42f1-adef-950ab3ccffbf # Balken
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Content
+        sortOrder: 1
+fields:
+  96d35940-d702-42f1-adef-950ab3ccffbf: # Balken
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: balken
+    instructions: 'Wählen Sie einen bestehenden grünen Balken aus, der angezeigt werden soll. Die eigentlichen Inhalte können Sie unter "Einträge" > "Grüne Balken" ändern.'
+    name: Balken
+    searchable: true
+    settings:
+      allowSelfRelations: false
+      limit: ''
+      localizeRelations: false
+      selectionLabel: 'Balkeninhalt auswählen'
+      showSiteMenu: true
+      source: null
+      sources:
+        - 'section:53bbfd63-ccab-4fe6-812b-2d972d6590aa' # Grüne Balken
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: null
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Entries
+handle: gruenerBalken
+name: 'Grüner Balken'
+sortOrder: 6

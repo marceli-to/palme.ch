@@ -1,0 +1,19 @@
+columnSuffix: null
+contentColumnType: text
+fieldGroup: fdd7ad79-29c5-4c8f-836a-ce5d1d6f9b9d # Common
+handle: anker
+instructions: 'Ankerziel innerhalb der Ziel-Seite. Format: "anker"-xter Abschnitt-xtes Element  (z.B. wenn Ziel im 3. Abschnitt das zweite Element: anker-3-2)'
+name: Anker
+searchable: true
+settings:
+  byteLimit: null
+  charLimit: null
+  code: ''
+  columnType: null
+  initialRows: '4'
+  multiline: ''
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText

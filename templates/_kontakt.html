@@ -1,0 +1,502 @@
+{% extends "_layout" %}
+
+{% block content %}
+
+{% if entry.type.name == "Link" and entry.linkZiel|length %}
+    {% redirect entry.linkZiel.one().getUrl() %}
+{% endif %}
+
+
+    {% include '_header.html' %}
+
+    {% if entry.slug != 'home' %}
+    <div class="section pb-0">
+        <div class="container">
+            <div class="container-inner">
+                <h1 class="page-title text-green">{{ entry.title }}</h1>
+            </div>
+        </div>
+    </div>
+    {% endif %}
+
+
+{% for block in entry.inhalteKontakt.all() %}
+
+    {% set loopIndexRow = loop.index %}
+
+    {% set class = '' %}
+
+    {% if block|length and block.type == "gruenerBalken" %}
+        {% set class = 'section-discover-palme py-60px setclass mb-80' %}
+    {% endif %}
+
+    {% if loop.index0 == 0 %}
+        {% set class = class ~ ' pt-0 pb-0' %}
+    {% elseif block|length and block.type == "bildBalken" %}
+        {% set class = 'section pb-0' %}
+    {% elseif block.type == "titel" or block.type == "adressbereich" %}
+        {% set class = class ~ ' pb-0' %}
+    {% elseif loop.last %}
+        {% set class = class ~ ' pt-0' %}
+    {% else %}
+        {% set class = class ~ ' pt-0 pb-0' %}
+    {% endif %}
+
+
+    <div class="section {{class}}">
+    {% if block|length and block.type != "bildBalken"%}
+        <div class="container">
+            <div class="container-inner">
+    {% endif %}
+
+
+                {% if block.type == "titel" %}
+
+                    <h2 id="anker-{{loopIndexRow}}-{{loop.index}}" class="section-title text-green mb-1">{{ block.titel }}</h2>
+
+                {% elseif block.type == "textblock" %}
+
+                    <div id="anker-{{loopIndexRow}}-{{loop.index}}" class="text-justify {{ loop.index < loop.length ? '' : 'mb-last-child-0' }}">
+                        {{ block.textblock }}
+                    </div>
+
+                {% elseif block.type == "textblockMitBild" %}
+
+                    <div id="anker-{{loopIndexRow}}-{{loop.index}}" class="row image-contents">
+
+                        {% if block.position == 'linksVomText' and block.bild|length %}
+
+                            <div class="col-lg-6 image-contents-image">
+                                <img src="{{ block.bild.one().getUrl() }}" alt="{{ block.bild.one().title }}"/>
+                            </div>
+
+                        {% endif %}
+
+                        <div class="col-lg-6 image-contents-contents">
+                            {% if block.titel != "" %}
+                            <h2 class="image-contents-title">{{ block.titel }}</h2>
+                            {% endif %}
+                            {{ block.textblock }}
+                        </div>
+
+                        {% if block.position == 'rechtsVomText' and block.bild|length %}
+
+                            <div class="col-lg-6 image-contents-image">
+                                <img src="{{ block.bild.one().getUrl() }}" alt="{{ block.bild.one().title }}"/>
+                            </div>
+
+                        {% endif %}
+
+                    </div>
+
+                {% elseif block.type == "downloads" %}
+
+                    {% if block.dateien|length == 1 %}
+                    <div class="download-item">
+                        <div class="download-item-name">
+                             <a target="_blank" href="{{ block.dateien.one().getUrl() }}">{{ block.dateien.one().title }}</a>
+                        </div>
+                        <div class="download-item-size">
+                            {{ (block.dateien.one().size / 1000000)|round(1, 'common') == 0 ? '0.1' : (block.dateien.one().size / 1000000)|round(1, 'common') }} MB
+                        </div>
+                        <div class="download-item-link">
+                            <a target="_blank" href="{{ block.dateien.one().getUrl() }}"><img src="/images/icons/download.svg" alt="Download"></a>
+                        </div>
+                    </div>
+                    {% elseif block.dateien|length > 1 %}
+
+                    <div class="accordions" id="accordions-{{ block.id }}-{{ loop.index0 }}">
+                        <div class="accordion">
+                            <div class="accordion-title {{ block.standardmaessigAufgeklappt ? '' : 'collapsed' }}" style="padding-left: 15px;" data-target="#accordion-{{ block.id }}" data-toggle="collapse">
+                                {{ block.kategorieTitel }}
+                            </div>
+
+                            <div class="accordion-contents collapse {{ block.standardmaessigAufgeklappt ? 'show' : '' }}" id="accordion-{{ block.id }}" data-parent="#accordions-{{ block.id }}-{{ loop.index0 }}">
+                                <table class="table table-downloads">
+                                    <tbody>
+                                        {% for datei in block.dateien.all() %}
+                                        <tr>
+                                            <td><a target="_blank" href="{{ datei.getUrl() }}">{{ datei.title }}</a></td>
+                                            <td width="100" align="right" style="padding-right:5px;">{{ (datei.size / 1000000)|round(1, 'common') == 0 ? '0.1' : (datei.size / 1000000)|round(1, 'common') }} MB</td>
+                                            <td width="40" align="right" style="padding-right:15px;"><a target="_blank" href="{{ datei.getUrl() }}"><img src="/images/icons/download.svg" alt="Download"></a></td>
+                                        </tr>
+                                        {% endfor %}
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    {% else %}
+                    <div class="download-item">
+                        <div class="download-item-name">
+                             Keine Datei zum Download vorhanden.
+                        </div>
+                    </div>
+                    {% endif %}
+
+
+                {% elseif block.type == "adressbereich" %}
+
+                    <h2 class="section-title text-green">{{ block.titel }} <span>{{ block.hauptadresse }}</span></h2>
+
+                    {% if block.bereiche|length >= 1 %}
+
+                    <div class="accordions" id="accordions-{{ block.id }}">
+                        {% for bereich in block.bereiche.all() %}
+                        <div class="accordion">
+                            <div class="accordion-title {{ block.standardmaessigAufgeklappt ? '' : 'collapsed' }}" style="padding-left: 15px;" data-target="#accordion-{{ block.id }}-{{loop.index0}}" data-toggle="collapse">
+                                {{ bereich.bereich }}
+                            </div>
+
+                            <div class="accordion-contents collapse {{ bereich.standardmaessigAufgeklappt ? 'show' : '' }}" id="accordion-{{ block.id }}-{{loop.index0}}" data-parent="#accordions-{{ block.id }}">
+                                <div class="accordion-contents-inner">
+                                    {{ bereich.text }}
+                                </div>
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </div>
+
+                    {% else %}
+                    <div class="download-item">
+                        <div class="download-item-name">
+                             Keine Bereiche vorhanden
+                        </div>
+                    </div>
+                    {% endif %}
+
+
+                {% elseif block.type == "bestellformulare" %}
+
+                    {% if block.formulare|length == 1 %}
+                    <div class="download-item">
+                        <div class="download-item-name">
+                             <a href="{{ formular.getUrl() }}">{{ block.formulare.one().title }}</a>
+                        </div>
+                        <div class="download-item-size">
+                            &nbsp;
+                        </div>
+                        <div class="download-item-link">
+                            <a href="{{ block.formulare.one().getUrl() }}"><img src="/images/icons/bestellformular.svg" alt="Bestellformular"></a>
+                        </div>
+                    </div>
+                    {% elseif block.formulare|length > 1 %}
+
+                    <div class="accordions" id="accordions-{{ block.id }}-{{ loop.index0 }}">
+                        <div class="accordion">
+                            <div class="accordion-title {{ block.standardmaessigAufgeklappt ? '' : 'collapsed' }}" style="padding-left: 15px;" data-target="#accordion-{{ block.id }}" data-toggle="collapse">
+                                {{ block.kategorieTitel }}
+                            </div>
+
+                            <div class="accordion-contents collapse {{ block.standardmaessigAufgeklappt ? 'show' : '' }}" id="accordion-{{ block.id }}" data-parent="#accordions-{{ block.id }}-{{ loop.index0 }}">
+                                <table class="table table-downloads">
+                                    <tbody>
+                                        {% for formular in block.formulare.all() %}
+                                        <tr>
+                                            <td><a href="{{ formular.getUrl() }}">{{ formular.title }}</a></td>
+                                            <td width="100" align="right" style="padding-right:5px;">&nbsp;</td>
+                                            <td width="40" align="right" style="padding-right:15px;"><a href="{{ formular.getUrl() }}"><img src="/images/icons/bestellformular.svg" alt="Bestellformular"></a></td>
+                                        </tr>
+                                        {% endfor %}
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+
+                    {% else %}
+                    <div class="download-item">
+                        <div class="download-item-name">
+                             Keine Formulare vorhanden.
+                        </div>
+                    </div>
+                    {% endif %}
+
+                {% elseif block.type == "gruenerBalken" %}
+
+                    {% set balken = block.balken.one() %}
+
+                    {% switch balken.spalten|length %}
+
+                        {% case "1" %}
+
+                            {% set size = 'col-lg-12' %}
+
+                        {% case "2" %}
+
+                            {% set size = 'col-lg-6' %}
+
+                        {% case "3" %}
+
+                            {% set size = 'col-lg-4' %}
+
+                        {% default %}
+
+                            {% set size = 'col-6 col-lg-3' %}
+
+                    {% endswitch %}
+
+                    {% if balken.titelAnzeigen %}
+                    <h2 class="section-title">{{ balken.title }}</h2>
+                    {% endif %}
+                    <div class="row company-details">
+
+                        {% for spalte in balken.spalten.all() %}
+                        <div class="{{ size }}">
+
+                            {% if spalte.verlinktMit|length %}
+                            <a class="thumbnail" href="{{ spalte.verlinktMit.one().getUrl() }}">
+                            {% else %}
+                            <span class="thumbnail">
+                            {% endif %}
+
+                                {% if spalte.icon|length and spalte.text is empty %}
+                                <img src="{{ spalte.icon.one().getUrl() }}" class="thumbnail-image" />
+                                <h3 class="thumbnail-caption">{{ spalte.titel }}</h3>
+
+                                {% elseif spalte.icon|length and spalte.text is not empty %}
+                                <h2 class="section-title">{{ spalte.titel }}</h2>
+                                {{ spalte.text }}
+                                <img src="{{ spalte.icon.one().getUrl() }}" width="108" />
+
+                                {% else %}
+                                <h2 class="section-title">{{ spalte.titel }}</h2>
+                                {{ spalte.text }}
+                                {% endif %}
+
+
+
+                            {% if spalte.verlinktMit %}
+                            </a>
+                            {% else %}
+                            </span>
+                            {% endif %}
+
+                        </div>
+                        {% endfor %}
+
+                    </div>
+
+                {% elseif block.type == "gallerie" %}
+                <div class="row image-links-row">
+                    {% for bild in block.bilder.all() %}
+                    <div class="col-lg-6">
+                        <a href="{{ bild.getUrl }}" data-lightbox="gallery" data-title="{{ bild.title }}" class="image-link">
+                            <img src="{{ bild.getUrl }}" class="image-link-image" />
+                            <div class="image-link-contents">
+                                <h4 class="image-link-title">{{ bild.title }}</h4>
+                                <p class="image-link-text">{{ bild.text }}</p>
+                            </div>
+                        </a>
+                    </div>
+                    {% endfor %}
+                </div>
+
+                {% elseif block.type == "hinweisBox" %}
+                <div class="alert alert-{{ block.farbe }}">
+                    {{ block.inhalt }}
+                </div>
+
+                {% elseif block.type == "bildBalken" and block.bild|length %}
+
+                    <img src="{{ block.bild.one().getUrl() }}" class="w-100" />
+
+                {% elseif block.type == "aktuellImPalmino" %}
+                    {% set anzahl = block.anzahlProdukte == "" ? 9999 : block.anzahlProdukte %}
+                    {% set produkte = craft.entries.section('palmino').one().aktuellImPalmino.limit(anzahl) %}
+
+                    <h2 class="section-title text-green">Aktuell im palmino</h2>
+
+                    <div class="row products-row">
+
+                        {% for produkt in produkte.all() %}
+                        <div class="col-md-6 col-lg-4">
+
+                            {% if produkt.linkziel|length %}
+                            <a href="{{ produkt.linkziel.one.getUrl() }}" class="product">
+                            {% else %}
+                            <span class="product">
+                            {% endif %}
+                                <div class="product-image">
+                                    <img src="{{ produkt.bild.one().getUrl() }}" />
+                                </div>
+
+                                <div class="product-details">
+                                    <h3 class="product-title">{{ produkt.titel }}</h3>
+
+                                    <p class="product-description">{{ produkt.beschreibung }}</p>
+
+                                    {% if produkt.tabelle|length %}
+                                    <ul class="product-prices">
+                                        {% for row in produkt.tabelle %}
+                                        <li class="product-prices-item">
+                                            <span class="product-prices-item-left">{{ row.bezeichnung }}</span>
+                                            <span class="product-prices-item-right">{{ row.preis }}</span>
+                                        </li>
+                                        {% endfor %}
+                                    </ul>
+                                    {% endif %}
+                                </div>
+                            {% if produkt.linkziel|length %}
+                            </a>
+                            {% else %}
+                            </span>
+                            {% endif %}
+                        </div>
+                        {% endfor %}
+                    </div>
+
+                {% elseif block.type == "meilensteine" %}
+
+                    <div class="spacer pt-3"></div>
+
+                    {% set i = 0 %}
+
+                    {% for meilenstein in block.meilensteine %}
+
+                        {% if i == 0 %}
+                            <div class="row milestones-row pb-3">
+                        {% endif %}
+
+                                <div class="col-sm-12 col-lg-{{ meilenstein.breite }} pb-3">
+                                    <div class="milestone">
+                                        <div class="milestone-details">
+                                            <h3 class="milestone-title">{{ meilenstein.jahr }}</h3>
+                                            <p class="milestone-description">{{ meilenstein.text }}</p>
+                                        </div>
+                                    </div>
+                                </div>
+                        {% set i = i + meilenstein.breite %}
+                        {% if i >= 12 %}
+                            </div>
+                        {% set i = 0 %}
+                        {% endif %}
+
+                    {% endfor %}
+
+                {% elseif block.type == "auflistungNews" %}
+
+                <h2 class="section-title text-green">News aus der Palme</h2>
+
+                <div class="news-list">
+                    {% set aktuelles = craft.entries.section('aktuell').limit(block.anzahlBeitraege).all() %}
+                    {% for news in aktuelles %}
+                    <div class="news">
+                        <div class="news-image">
+                            {% if news.hauptbild|length %}
+                            <img src="{{ news.hauptbild.one().getUrl() }}" class="news-image-img" />
+                            {% endif %}
+                        </div>
+
+                        <div class="news-contents">
+                            <p class="news-date">{{ news.postDate.format('d. F Y') }}</p>
+                            <h3 class="news-title">{{ news.title }}</h3>
+
+                            {{ news.teaserTextFuerUebersichtsseite|replace({'<p>': '<p class="news-excerpt">'})|raw }}
+
+                            {% if news.inhalte|length %}
+                            <a class="btn btn-ui-outline news-readmore" href="{{ news.getUrl }}">weiterlesen</a>
+                            {% endif %}
+                        </div>
+                    </div>
+                    {% endfor %}
+                </div>
+
+                {% elseif block.type == "team" and entry.organAbteilung|length %}
+
+                    {% for abteilung in entry.organAbteilung.all() %}
+
+                        {% if abteilung.nameOrganAbteilung is not empty %}
+                        <h2 class="section-title text-green" {#{ loop.index0 == 0 ? '' : 'style="margin-top: 80px;"'  }#}>{{ abteilung.nameOrganAbteilung }}</h2>
+                        {% endif %}
+
+                        <div class="row members-row">
+                            {% for mitglied in abteilung.teammitglied.all() %}
+                            <div class="col-lg-4">
+                                <div class="member" style="background-image:url({{ mitglied.bild.one().getUrl() }})">
+                                    <img src="{{ mitglied.bild.one().getUrl() }}"/>
+                                    <div class="member-details">
+                                        <h3 class="member-name">{{ mitglied.vornameName }}</h3>
+                                        <p class="member-text">
+                                            {% if mitglied.funktion != "" %}<span>{{ mitglied.funktion }}</span>{% endif %}
+                                            {% if mitglied.telefon != "" %}<span>T <a href="tel:{{ mitglied.telefon }}">{{ mitglied.telefon }}</a></span>{% endif %}
+                                            {% if mitglied.eMail != "" %}<span><a href="mailto:{{ mitglied.eMail }}">{{ mitglied.eMail }}</a></span>{% endif %}
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                            {% endfor %}
+                        </div>
+                    {% endfor %}
+
+                {% elseif block.type == "auflistungUnterseiten" and entry.hasDescendants() %}
+
+                    {% set subpages = craft.entries.section(entry.section).descendantOf(entry).all() %}
+                    <div class="news-list">
+                        {% for subpage in subpages %}
+                        <div class="news">
+                            <div class="news-image">
+                                {% if subpage.header|length and subpage.header.one().bild|length %}
+                                    <img src="{{ subpage.header.one().bild.one().getUrl() }}" class="news-image-img" />
+                                {% elseif subpage.type.name == "Link" and subpage.linkZiel|length and subpage.linkZiel.one().header|length and subpage.linkZiel.one().header.one().bild|length %}
+                                    <img src="{{ subpage.linkZiel.one().header.one().bild.one().getUrl() }}" class="news-image-img" />
+                                {% endif %}
+                            </div>
+
+                            <div class="news-contents">
+                                <h3 class="news-title">{{ subpage.title }}</h3>
+
+                                {% if subpage.teaserTextFuerUebersichtsseite == "" and subpage.inhalte|length and subpage.inhalte.one().abschnitt.type('textblock')|length %}
+
+                                    {% set myMatrixBlockQuery = subpage.inhalte.one().abschnitt.type('textblock') %}
+
+                                    {% if myMatrixBlockQuery|length %}
+                                        {% set firstP =  myMatrixBlockQuery.one().textblock|split('</p>') %}
+                                        {{ firstP[0]|replace({'<p>': '<p class="news-excerpt">'})|raw }}</p>
+                                    {% endif %}
+
+                                {% else %}
+
+                                    {{ subpage.teaserTextFuerUebersichtsseite|replace({'<p>': '<p class="news-excerpt">'})|raw }}
+
+                                {% endif %}
+
+                                {% if subpage.type.name == "Link" and subpage.linkZiel|length %}
+                                <a class="btn btn-ui-outline news-readmore" href="{{ subpage.linkZiel.one().getUrl() }}">mehr erfahren</a>
+                                {% else %}
+                                <a class="btn btn-ui-outline news-readmore" href="{{ subpage.getUrl() }}">mehr erfahren</a>
+                                {% endif %}
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </div>
+                {% endif %}
+
+
+
+{% if block|length and block.type != "bildBalken"%}
+            </div>
+        </div>
+{% endif %}
+    </div>
+
+{% endfor %}
+
+
+<div class="section section pb-0">
+    <img src="https://www.palme.ch/assets/header/balken/Palme_Website_Plan_150ppi.jpg" class="w-100 d-none d-md-block">
+    <img src="https://www.palme.ch/assets/header/balken/Palme_Website_Plan_Mobile_150ppi.jpg" class="w-100 d-block d-md-none">
+</div>
+
+<div class="section pb-0">
+    <div class="container">
+        <div class="container-inner">
+            <img src="https://www.palme.ch/assets/header/balken/Palme_Website_Legende_150ppi.jpg" class="d-none d-sm-block plan-legende">
+            <img src="https://www.palme.ch/assets/header/balken/Palme_Website_Legende_Mobile_150ppi.jpg" class="d-block d-sm-none" style="width: 100%;">
+        </div>
+    </div>
+</div>
+
+
+{% endblock %}

@@ -1,0 +1,12 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: 0fc03f0a-2d0a-47ad-9e64-ea79b6a68c7e # Globals
+handle: eMail
+instructions: ''
+name: E-Mail
+searchable: true
+settings:
+  placeholder: ''
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\Email

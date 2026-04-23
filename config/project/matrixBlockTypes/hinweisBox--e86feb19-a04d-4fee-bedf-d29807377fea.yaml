@@ -1,0 +1,107 @@
+field: 29307db4-f5d0-4573-9d9e-80c6cdc2373b # Abschnitt
+fieldLayouts:
+  f85e63e8-8c32-4397-b968-8ae009786057:
+    tabs:
+      -
+        elements:
+          -
+            fieldUid: 78137416-7466-4eac-98d5-7595d976d578 # Inhalt
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: e272265f-2232-498d-8ba1-f071a6050f5b # Farbe
+            instructions: null
+            label: null
+            required: true
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Content
+        sortOrder: 1
+fields:
+  78137416-7466-4eac-98d5-7595d976d578: # Inhalt
+    columnSuffix: null
+    contentColumnType: text
+    fieldGroup: null
+    handle: inhalt
+    instructions: ''
+    name: Inhalt
+    searchable: true
+    settings:
+      availableTransforms: '*'
+      availableVolumes:
+        - 51e2d8b5-b1e2-4fc9-8c8e-e58f297773c8 # Downloads
+        - 2719d54b-dedb-4dc7-a559-42dbb0be5122 # Bilder
+      columnType: text
+      configSelectionMode: choose
+      defaultTransform: ''
+      manualConfig: ''
+      purifierConfig: ''
+      purifyHtml: '1'
+      redactorConfig: Standard.json
+      removeEmptyTags: '1'
+      removeInlineStyles: '1'
+      removeNbsp: '1'
+      showHtmlButtonForNonAdmins: '1'
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      uiMode: enlarged
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\redactor\Field
+  e272265f-2232-498d-8ba1-f071a6050f5b: # Farbe
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: farbe
+    instructions: 'Fabe der Box (je nach Wichtigkeit)'
+    name: Farbe
+    searchable: true
+    settings:
+      optgroups: true
+      options:
+        -
+          __assoc__:
+            -
+              - label
+              - Blau
+            -
+              - value
+              - info
+            -
+              - default
+              - '1'
+        -
+          __assoc__:
+            -
+              - label
+              - Gelb
+            -
+              - value
+              - warning
+            -
+              - default
+              - ''
+        -
+          __assoc__:
+            -
+              - label
+              - Rot
+            -
+              - value
+              - danger
+            -
+              - default
+              - ''
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\Dropdown
+handle: hinweisBox
+name: Hinweis-Box
+sortOrder: 8

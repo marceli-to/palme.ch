@@ -1,0 +1,177 @@
+field: 921b60e2-1794-43c7-a95c-538cd6c4d3f9 # Spalten
+fieldLayouts:
+  55583c30-278b-43a5-94fc-532a71e6089f:
+    tabs:
+      -
+        elements:
+          -
+            fieldUid: 161c3dec-93fc-4c72-a351-35d10c77d14c # Titel
+            instructions: null
+            label: null
+            required: '1'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: 5104679b-58cd-414f-b9ef-ee4461015ede # Icon
+            instructions: null
+            label: null
+            required: '0'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: 2c1d9033-c8db-4de7-8e2d-1c5cd880a42e # Icon verlinkt mit
+            instructions: null
+            label: null
+            required: '0'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: 7c70b204-6738-43cd-9bdb-5201d632e90f # Text
+            instructions: null
+            label: null
+            required: '0'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: bcd76054-a284-4fd5-afd9-b89e494036f0 # Spalte verlinkt mit
+            instructions: null
+            label: null
+            required: '0'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Content
+        sortOrder: 1
+fields:
+  2c1d9033-c8db-4de7-8e2d-1c5cd880a42e: # Icon verlinkt mit
+    columnSuffix: null
+    contentColumnType: string(255)
+    fieldGroup: null
+    handle: iconVerlinktMit
+    instructions: 'Gilt nur für das Icon (falls vorhanden). Wenn das Feld leer gelassen wird, wird das Icon nicht verlinkt.'
+    name: 'Icon verlinkt mit'
+    searchable: true
+    settings:
+      maxLength: '255'
+      placeholder: 'https://'
+      types:
+        - url
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\Url
+  7c70b204-6738-43cd-9bdb-5201d632e90f: # Text
+    columnSuffix: null
+    contentColumnType: text
+    fieldGroup: null
+    handle: text
+    instructions: 'Der Text wird zwischen Titel und Icon angezeigt'
+    name: Text
+    searchable: true
+    settings:
+      availableTransforms: '*'
+      availableVolumes: '*'
+      columnType: text
+      configSelectionMode: choose
+      defaultTransform: ''
+      manualConfig: ''
+      purifierConfig: ''
+      purifyHtml: '1'
+      redactorConfig: Simple.json
+      removeEmptyTags: '1'
+      removeInlineStyles: '1'
+      removeNbsp: '1'
+      showHtmlButtonForNonAdmins: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      uiMode: enlarged
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\redactor\Field
+  161c3dec-93fc-4c72-a351-35d10c77d14c: # Titel
+    columnSuffix: null
+    contentColumnType: text
+    fieldGroup: null
+    handle: titel
+    instructions: ''
+    name: Titel
+    searchable: true
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: ''
+      columnType: null
+      initialRows: '4'
+      multiline: ''
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  5104679b-58cd-414f-b9ef-ee4461015ede: # Icon
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: icon
+    instructions: 'Falls Icon verlinkt werden soll bitte doppelklicken und Link einsetzen.'
+    name: Icon
+    searchable: false
+    settings:
+      allowSelfRelations: false
+      allowUploads: true
+      allowedKinds:
+        - image
+      defaultUploadLocationSource: 'volume:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+      defaultUploadLocationSubpath: ''
+      limit: '1'
+      localizeRelations: false
+      previewMode: full
+      restrictFiles: '1'
+      selectionLabel: 'Icon hinzufügen'
+      showSiteMenu: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      singleUploadLocationSource: 'volume:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+      singleUploadLocationSubpath: ''
+      source: null
+      sources: '*'
+      targetSiteId: null
+      useSingleFolder: true
+      validateRelatedElements: false
+      viewMode: list
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Assets
+  bcd76054-a284-4fd5-afd9-b89e494036f0: # Spalte verlinkt mit
+    columnSuffix: null
+    contentColumnType: string
+    fieldGroup: null
+    handle: verlinktMit
+    instructions: 'Verlinkt die ganze Spalte mit einer anderen Seite (z.B. auf der Startseite). Für die Verlinkung des Icons alleine bitte Icon oben doppelklicken,'
+    name: 'Spalte verlinkt mit'
+    searchable: true
+    settings:
+      allowSelfRelations: false
+      limit: '1'
+      localizeRelations: false
+      selectionLabel: 'Link einfügen'
+      showSiteMenu: true
+      source: null
+      sources: '*'
+      targetSiteId: null
+      validateRelatedElements: false
+      viewMode: null
+    translationKeyFormat: null
+    translationMethod: site
+    type: craft\fields\Entries
+handle: spalte
+name: 'Spalte hinzufügen'
+sortOrder: 1

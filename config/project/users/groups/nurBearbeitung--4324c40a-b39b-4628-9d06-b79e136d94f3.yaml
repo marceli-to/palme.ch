@@ -1,0 +1,124 @@
+description: null
+handle: nurBearbeitung
+name: 'Nur Bearbeitung'
+permissions:
+  - accesscp
+  - accessplugin-freeform
+  - accessplugin-redirect
+  - 'createentries:57097925-6551-4ffb-9c2e-19f12b8bab3b' # Aktuell
+  - 'deletepeerentrydrafts:b29c3cf2-8699-452f-9c81-4a0452e17b6b' # Palmino
+  - 'editglobalset:1b4f84d5-aa24-4a2b-9ee1-cad1b2d7195d' # Bestellformulare
+  - 'editglobalset:611971e9-9680-4a4d-bbbf-7bc04c378fe3' # Allgemeine Adresse
+  - 'editglobalset:adb23a3d-5fcf-4a4f-8771-e6d2d28965fd' # Freie Plätze
+  - freeform-submissionsaccess
+  - 'freeform-submissionsmanage:1'
+  - 'viewassets:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+  - 'saveassets:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+  - 'editimages:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+  - 'viewpeerassets:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+  - 'savepeerassets:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+  - 'replacepeerfiles:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+  - 'editpeerimages:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+  - 'createfolders:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+  - 'viewassets:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+  - 'saveassets:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+  - 'editimages:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+  - 'viewpeerassets:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+  - 'savepeerassets:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+  - 'replacepeerfiles:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+  - 'editpeerimages:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+  - 'createfolders:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+  - 'viewassets:de5e7711-3390-4bc5-9ec7-d2526829a6a2' # Aktuelles
+  - 'saveassets:de5e7711-3390-4bc5-9ec7-d2526829a6a2' # Aktuelles
+  - 'editimages:de5e7711-3390-4bc5-9ec7-d2526829a6a2' # Aktuelles
+  - 'viewpeerassets:de5e7711-3390-4bc5-9ec7-d2526829a6a2' # Aktuelles
+  - 'savepeerassets:de5e7711-3390-4bc5-9ec7-d2526829a6a2' # Aktuelles
+  - 'replacepeerfiles:de5e7711-3390-4bc5-9ec7-d2526829a6a2' # Aktuelles
+  - 'editpeerimages:de5e7711-3390-4bc5-9ec7-d2526829a6a2' # Aktuelles
+  - 'createfolders:de5e7711-3390-4bc5-9ec7-d2526829a6a2' # Aktuelles
+  - 'viewassets:d1cc5236-1212-4141-9d2a-f62b5fff748a' # Header
+  - 'saveassets:d1cc5236-1212-4141-9d2a-f62b5fff748a' # Header
+  - 'editimages:d1cc5236-1212-4141-9d2a-f62b5fff748a' # Header
+  - 'viewpeerassets:d1cc5236-1212-4141-9d2a-f62b5fff748a' # Header
+  - 'savepeerassets:d1cc5236-1212-4141-9d2a-f62b5fff748a' # Header
+  - 'replacepeerfiles:d1cc5236-1212-4141-9d2a-f62b5fff748a' # Header
+  - 'editpeerimages:d1cc5236-1212-4141-9d2a-f62b5fff748a' # Header
+  - 'createfolders:d1cc5236-1212-4141-9d2a-f62b5fff748a' # Header
+  - 'viewassets:51e2d8b5-b1e2-4fc9-8c8e-e58f297773c8' # Downloads
+  - 'saveassets:51e2d8b5-b1e2-4fc9-8c8e-e58f297773c8' # Downloads
+  - 'editimages:51e2d8b5-b1e2-4fc9-8c8e-e58f297773c8' # Downloads
+  - 'viewpeerassets:51e2d8b5-b1e2-4fc9-8c8e-e58f297773c8' # Downloads
+  - 'savepeerassets:51e2d8b5-b1e2-4fc9-8c8e-e58f297773c8' # Downloads
+  - 'replacepeerfiles:51e2d8b5-b1e2-4fc9-8c8e-e58f297773c8' # Downloads
+  - 'editpeerimages:51e2d8b5-b1e2-4fc9-8c8e-e58f297773c8' # Downloads
+  - 'createfolders:51e2d8b5-b1e2-4fc9-8c8e-e58f297773c8' # Downloads
+  - 'viewentries:04116e55-50b4-4b3c-879e-4f91995fc742' # Wohnen & Arbeiten
+  - 'saveentries:04116e55-50b4-4b3c-879e-4f91995fc742' # Wohnen & Arbeiten
+  - 'viewpeerentrydrafts:04116e55-50b4-4b3c-879e-4f91995fc742' # Wohnen & Arbeiten
+  - 'savepeerentrydrafts:04116e55-50b4-4b3c-879e-4f91995fc742' # Wohnen & Arbeiten
+  - 'viewpeerentries:04116e55-50b4-4b3c-879e-4f91995fc742' # Wohnen & Arbeiten
+  - 'savepeerentries:04116e55-50b4-4b3c-879e-4f91995fc742' # Wohnen & Arbeiten
+  - 'viewentries:57097925-6551-4ffb-9c2e-19f12b8bab3b' # Aktuell
+  - 'saveentries:57097925-6551-4ffb-9c2e-19f12b8bab3b' # Aktuell
+  - 'viewpeerentrydrafts:57097925-6551-4ffb-9c2e-19f12b8bab3b' # Aktuell
+  - 'savepeerentrydrafts:57097925-6551-4ffb-9c2e-19f12b8bab3b' # Aktuell
+  - 'viewpeerentries:57097925-6551-4ffb-9c2e-19f12b8bab3b' # Aktuell
+  - 'savepeerentries:57097925-6551-4ffb-9c2e-19f12b8bab3b' # Aktuell
+  - 'viewentries:53bbfd63-ccab-4fe6-812b-2d972d6590aa' # Grüne Balken
+  - 'saveentries:53bbfd63-ccab-4fe6-812b-2d972d6590aa' # Grüne Balken
+  - 'viewpeerentrydrafts:53bbfd63-ccab-4fe6-812b-2d972d6590aa' # Grüne Balken
+  - 'savepeerentrydrafts:53bbfd63-ccab-4fe6-812b-2d972d6590aa' # Grüne Balken
+  - 'viewpeerentries:53bbfd63-ccab-4fe6-812b-2d972d6590aa' # Grüne Balken
+  - 'savepeerentries:53bbfd63-ccab-4fe6-812b-2d972d6590aa' # Grüne Balken
+  - 'viewentries:9c7ccc43-0490-4900-8c1a-31f56f7644fd' # Bestellformulare
+  - 'saveentries:9c7ccc43-0490-4900-8c1a-31f56f7644fd' # Bestellformulare
+  - 'viewpeerentrydrafts:9c7ccc43-0490-4900-8c1a-31f56f7644fd' # Bestellformulare
+  - 'savepeerentrydrafts:9c7ccc43-0490-4900-8c1a-31f56f7644fd' # Bestellformulare
+  - 'viewpeerentries:9c7ccc43-0490-4900-8c1a-31f56f7644fd' # Bestellformulare
+  - 'savepeerentries:9c7ccc43-0490-4900-8c1a-31f56f7644fd' # Bestellformulare
+  - 'viewentries:b29c3cf2-8699-452f-9c81-4a0452e17b6b' # Palmino
+  - 'saveentries:b29c3cf2-8699-452f-9c81-4a0452e17b6b' # Palmino
+  - 'viewpeerentrydrafts:b29c3cf2-8699-452f-9c81-4a0452e17b6b' # Palmino
+  - 'savepeerentrydrafts:b29c3cf2-8699-452f-9c81-4a0452e17b6b' # Palmino
+  - 'viewentries:d6b6b28a-1972-496d-b07c-c49dc4793890' # Impressum
+  - 'saveentries:d6b6b28a-1972-496d-b07c-c49dc4793890' # Impressum
+  - 'viewpeerentrydrafts:d6b6b28a-1972-496d-b07c-c49dc4793890' # Impressum
+  - 'savepeerentrydrafts:d6b6b28a-1972-496d-b07c-c49dc4793890' # Impressum
+  - 'viewentries:cca7e216-ee5f-4278-a1ed-7192e2f186bf' # Datenschutz
+  - 'saveentries:cca7e216-ee5f-4278-a1ed-7192e2f186bf' # Datenschutz
+  - 'viewpeerentrydrafts:cca7e216-ee5f-4278-a1ed-7192e2f186bf' # Datenschutz
+  - 'savepeerentrydrafts:cca7e216-ee5f-4278-a1ed-7192e2f186bf' # Datenschutz
+  - 'viewentries:245b021c-0d84-4f1e-92db-80c902603fad' # Kontakt
+  - 'saveentries:245b021c-0d84-4f1e-92db-80c902603fad' # Kontakt
+  - 'viewpeerentrydrafts:245b021c-0d84-4f1e-92db-80c902603fad' # Kontakt
+  - 'savepeerentrydrafts:245b021c-0d84-4f1e-92db-80c902603fad' # Kontakt
+  - 'viewentries:aef4aa79-03cd-49ac-b5bf-c661fc9d1e16' # Produkte & Dienstleistungen
+  - 'saveentries:aef4aa79-03cd-49ac-b5bf-c661fc9d1e16' # Produkte & Dienstleistungen
+  - 'viewpeerentrydrafts:aef4aa79-03cd-49ac-b5bf-c661fc9d1e16' # Produkte & Dienstleistungen
+  - 'savepeerentrydrafts:aef4aa79-03cd-49ac-b5bf-c661fc9d1e16' # Produkte & Dienstleistungen
+  - 'viewpeerentries:aef4aa79-03cd-49ac-b5bf-c661fc9d1e16' # Produkte & Dienstleistungen
+  - 'savepeerentries:aef4aa79-03cd-49ac-b5bf-c661fc9d1e16' # Produkte & Dienstleistungen
+  - 'viewentries:86795702-5c70-4abe-820d-7ec99f9ad22a' # Home
+  - 'saveentries:86795702-5c70-4abe-820d-7ec99f9ad22a' # Home
+  - 'viewpeerentrydrafts:86795702-5c70-4abe-820d-7ec99f9ad22a' # Home
+  - 'savepeerentrydrafts:86795702-5c70-4abe-820d-7ec99f9ad22a' # Home
+  - 'viewentries:60385232-b038-48bc-aa50-e071e1483e94' # Spenden
+  - 'saveentries:60385232-b038-48bc-aa50-e071e1483e94' # Spenden
+  - 'viewpeerentrydrafts:60385232-b038-48bc-aa50-e071e1483e94' # Spenden
+  - 'savepeerentrydrafts:60385232-b038-48bc-aa50-e071e1483e94' # Spenden
+  - 'viewentries:35491495-7ae0-4845-b2da-c14fe9c88e08' # Stellen & Wohnplätze
+  - 'saveentries:35491495-7ae0-4845-b2da-c14fe9c88e08' # Stellen & Wohnplätze
+  - 'viewpeerentrydrafts:35491495-7ae0-4845-b2da-c14fe9c88e08' # Stellen & Wohnplätze
+  - 'savepeerentrydrafts:35491495-7ae0-4845-b2da-c14fe9c88e08' # Stellen & Wohnplätze
+  - 'viewentries:4774020a-a8fd-47c3-a6ff-b466e8638a85' # Palme
+  - 'saveentries:4774020a-a8fd-47c3-a6ff-b466e8638a85' # Palme
+  - 'viewpeerentrydrafts:4774020a-a8fd-47c3-a6ff-b466e8638a85' # Palme
+  - 'savepeerentrydrafts:4774020a-a8fd-47c3-a6ff-b466e8638a85' # Palme
+  - 'viewpeerentries:4774020a-a8fd-47c3-a6ff-b466e8638a85' # Palme
+  - 'savepeerentries:4774020a-a8fd-47c3-a6ff-b466e8638a85' # Palme
+  - 'changeauthorforpeerentries:57097925-6551-4ffb-9c2e-19f12b8bab3b' # Aktuell
+  - 'changeauthorforpeerentries:9c7ccc43-0490-4900-8c1a-31f56f7644fd' # Bestellformulare
+  - 'changeauthorforpeerentries:53bbfd63-ccab-4fe6-812b-2d972d6590aa' # Grüne Balken
+  - 'changeauthorforpeerentries:4774020a-a8fd-47c3-a6ff-b466e8638a85' # Palme
+  - 'changeauthorforpeerentries:aef4aa79-03cd-49ac-b5bf-c661fc9d1e16' # Produkte & Dienstleistungen
+  - 'changeauthorforpeerentries:04116e55-50b4-4b3c-879e-4f91995fc742' # Wohnen & Arbeiten

@@ -1,0 +1,75 @@
+field: 674abe59-d8af-4cbd-a39b-af74b9812097 # Bereiche
+fieldLayouts:
+  09da65cc-cb82-4b12-a107-737c72d1f0f5:
+    tabs:
+      -
+        elements:
+          -
+            fieldUid: a937dc6a-ef57-4811-b8a6-201935148541 # Bereich
+            instructions: null
+            label: null
+            required: '0'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: f35ba33c-dabe-4014-b6c5-a8aa8970a0ef # Text
+            instructions: null
+            label: null
+            required: '0'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Content
+        sortOrder: 1
+fields:
+  a937dc6a-ef57-4811-b8a6-201935148541: # Bereich
+    columnSuffix: null
+    contentColumnType: text
+    fieldGroup: null
+    handle: bereich
+    instructions: ''
+    name: Bereich
+    searchable: true
+    settings:
+      byteLimit: null
+      charLimit: null
+      code: ''
+      columnType: null
+      initialRows: '4'
+      multiline: ''
+      placeholder: null
+      uiMode: normal
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\fields\PlainText
+  f35ba33c-dabe-4014-b6c5-a8aa8970a0ef: # Text
+    columnSuffix: null
+    contentColumnType: text
+    fieldGroup: null
+    handle: text
+    instructions: ''
+    name: Text
+    searchable: true
+    settings:
+      availableTransforms: '*'
+      availableVolumes: ''
+      columnType: text
+      configSelectionMode: choose
+      defaultTransform: ''
+      manualConfig: ''
+      purifierConfig: ''
+      purifyHtml: '1'
+      redactorConfig: Standard.json
+      removeEmptyTags: '1'
+      removeInlineStyles: '1'
+      removeNbsp: '1'
+      showHtmlButtonForNonAdmins: true
+      showUnpermittedFiles: false
+      showUnpermittedVolumes: false
+      uiMode: enlarged
+    translationKeyFormat: null
+    translationMethod: none
+    type: craft\redactor\Field
