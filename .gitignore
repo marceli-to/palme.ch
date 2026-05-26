@@ -57,3 +57,5 @@ prepros-6.config
 !/.ddev/docker-compose.vite.yaml
 !/storage/.gitignore
 /web/cpresources
+/.data
+.env-prod
