@@ -1,10 +1,9 @@
 {% if stoererHref %}
     <a class="banner-stoerer" href="{{ stoererHref }}">
-        <span class="banner-stoerer-text">{{ stoererText|escape|nl2br }}</span>
-        <span class="banner-stoerer-cta">Mehr erfahren</span>
+      <span class="banner-stoerer-text">{{ stoererText|escape|nl2br }}</span>
     </a>
 {% else %}
     <div class="banner-stoerer">
-        <span class="banner-stoerer-text">{{ stoererText|escape|nl2br }}</span>
+      <span class="banner-stoerer-text">{{ stoererText|escape|nl2br }}</span>
     </div>
 {% endif %}
