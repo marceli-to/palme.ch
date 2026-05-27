@@ -1,0 +1,39 @@
+description: 'Bearbeitung von Grüne Balken und Kontakt'
+handle: gruenebalkenKontakt
+name: 'Grüne Balken & Kontakt'
+permissions:
+  - accesscp
+  - 'viewassets:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+  - 'saveassets:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+  - 'editimages:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+  - 'viewpeerassets:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+  - 'savepeerassets:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+  - 'replacepeerfiles:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+  - 'editpeerimages:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+  - 'createfolders:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
+  - 'viewassets:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+  - 'saveassets:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+  - 'editimages:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+  - 'viewpeerassets:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+  - 'savepeerassets:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+  - 'replacepeerfiles:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+  - 'editpeerimages:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+  - 'createfolders:ace27970-265b-4c9b-982d-cd3b717c5088' # Icons
+  - 'viewassets:de5e7711-3390-4bc5-9ec7-d2526829a6a2' # Aktuelles
+  - 'saveassets:de5e7711-3390-4bc5-9ec7-d2526829a6a2' # Aktuelles
+  - 'editimages:de5e7711-3390-4bc5-9ec7-d2526829a6a2' # Aktuelles
+  - 'viewpeerassets:de5e7711-3390-4bc5-9ec7-d2526829a6a2' # Aktuelles
+  - 'savepeerassets:de5e7711-3390-4bc5-9ec7-d2526829a6a2' # Aktuelles
+  - 'replacepeerfiles:de5e7711-3390-4bc5-9ec7-d2526829a6a2' # Aktuelles
+  - 'editpeerimages:de5e7711-3390-4bc5-9ec7-d2526829a6a2' # Aktuelles
+  - 'createfolders:de5e7711-3390-4bc5-9ec7-d2526829a6a2' # Aktuelles
+  - 'viewentries:53bbfd63-ccab-4fe6-812b-2d972d6590aa' # Grüne Balken
+  - 'saveentries:53bbfd63-ccab-4fe6-812b-2d972d6590aa' # Grüne Balken
+  - 'viewpeerentrydrafts:53bbfd63-ccab-4fe6-812b-2d972d6590aa' # Grüne Balken
+  - 'savepeerentrydrafts:53bbfd63-ccab-4fe6-812b-2d972d6590aa' # Grüne Balken
+  - 'viewpeerentries:53bbfd63-ccab-4fe6-812b-2d972d6590aa' # Grüne Balken
+  - 'savepeerentries:53bbfd63-ccab-4fe6-812b-2d972d6590aa' # Grüne Balken
+  - 'viewentries:245b021c-0d84-4f1e-92db-80c902603fad' # Kontakt
+  - 'saveentries:245b021c-0d84-4f1e-92db-80c902603fad' # Kontakt
+  - 'viewpeerentrydrafts:245b021c-0d84-4f1e-92db-80c902603fad' # Kontakt
+  - 'savepeerentrydrafts:245b021c-0d84-4f1e-92db-80c902603fad' # Kontakt
