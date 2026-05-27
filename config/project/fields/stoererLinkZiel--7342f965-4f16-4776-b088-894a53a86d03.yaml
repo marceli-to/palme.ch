@@ -1,0 +1,21 @@
+columnSuffix: null
+contentColumnType: string
+fieldGroup: fdd7ad79-29c5-4c8f-836a-ce5d1d6f9b9d # Common
+handle: stoererLinkZiel
+instructions: 'Optional. Interne Seite, auf die der Störer verlinkt.'
+name: 'Störer-Link-Ziel'
+searchable: false
+settings:
+  allowSelfRelations: false
+  limit: '1'
+  localizeRelations: false
+  selectionLabel: 'Link-Ziel auswählen'
+  showSiteMenu: true
+  source: null
+  sources: '*'
+  targetSiteId: null
+  validateRelatedElements: false
+  viewMode: null
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\Entries

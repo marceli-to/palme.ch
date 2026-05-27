@@ -1,13 +1,16 @@
 {% if entry is defined and entry.section.handle == "aktuell"  %}
 
-{% set slide = craft.entries.section('home').one().header.one() %}
+{% set headerSource = craft.entries.section('home').one() %}
+{% set slide = headerSource.header.one() %}
 
 {% elseif entry is not defined %}
 
-{% set slide = craft.entries.section('home').one().header.one() %}
+{% set headerSource = craft.entries.section('home').one() %}
+{% set slide = headerSource.header.one() %}
 
 {% elseif entry.header is defined and entry.header|length %}
 
+{% set headerSource = entry %}
 {% set slide = entry.header.one() %}
 
 {% endif %}
@@ -33,6 +36,12 @@
     {% endif %}
 {% endif %}
 
+{% set stoererEnabled = (headerSource is defined and headerSource.stoererAnzeigen is defined) ? headerSource.stoererAnzeigen : false %}
+{% set stoererText = (headerSource is defined and headerSource.stoererText is defined) ? headerSource.stoererText : '' %}
+{% set showStoerer = stoererEnabled and stoererText|trim != '' %}
+{% set stoererTarget = (headerSource is defined and headerSource.stoererLinkZiel is defined and headerSource.stoererLinkZiel|length) ? headerSource.stoererLinkZiel.one() : null %}
+{% set stoererHref = stoererTarget ? stoererTarget.getUrl() : null %}
+
 {% if entry is defined and entry.section.handle == "home"  %}
 
     <div class="banner banner-home">
@@ -49,11 +58,13 @@
                 </h1>
             </div>
         </div>
+        {% if showStoerer %}{% include '_stoerer.html' %}{% endif %}
     </div>
 
 {% else %}
 
     <div class="banner banner-non-home" style="{{ imgStyles is defined ? imgStyles }}">
+        {% if showStoerer %}{% include '_stoerer.html' %}{% endif %}
     </div>
 
 {% endif %}

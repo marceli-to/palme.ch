@@ -1,0 +1,19 @@
+columnSuffix: null
+contentColumnType: text
+fieldGroup: fdd7ad79-29c5-4c8f-836a-ce5d1d6f9b9d # Common
+handle: stoererText
+instructions: 'Kurzer Text im Störer.'
+name: 'Störer-Text'
+searchable: true
+settings:
+  byteLimit: null
+  charLimit: null
+  code: ''
+  columnType: null
+  initialRows: '3'
+  multiline: '1'
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: site
+type: craft\fields\PlainText

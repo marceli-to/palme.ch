@@ -49,6 +49,37 @@ fieldLayouts:
       -
         elements:
           -
+            fieldUid: 9b91a4f8-0360-497d-b62b-4112ed5ec2e8 # Störer anzeigen
+            instructions: null
+            label: null
+            required: '0'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: c790b006-2fbc-4934-ab14-942de22c42a3 # Störer-Text
+            instructions: null
+            label: null
+            required: '0'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+          -
+            fieldUid: 7342f965-4f16-4776-b088-894a53a86d03 # Störer-Link-Ziel
+            instructions: null
+            label: null
+            required: '0'
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            warning: null
+            width: 100
+        name: Störer
+        sortOrder: 2
+      -
+        elements:
+          -
             fieldUid: eeb21db9-8444-4167-8de0-941174cd9ae4 # Meta-Description
             instructions: null
             label: null
@@ -58,7 +89,7 @@ fieldLayouts:
             warning: null
             width: 100
         name: SEO
-        sortOrder: 2
+        sortOrder: 3
 handle: home
 hasTitleField: false
 name: Home
