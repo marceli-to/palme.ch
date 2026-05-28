@@ -52,7 +52,7 @@ fields:
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
-    translationMethod: none
+    translationMethod: site
     type: craft\fields\PlainText
   efd7523b-da75-4532-b767-f3501b652703: # Standardmässig aufgeklappt?
     columnSuffix: null

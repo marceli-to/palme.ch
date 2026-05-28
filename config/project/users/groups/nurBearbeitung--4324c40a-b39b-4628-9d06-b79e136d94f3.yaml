@@ -3,6 +3,8 @@ handle: nurBearbeitung
 name: 'Nur Bearbeitung'
 permissions:
   - accesscp
+  - 'editSite:e9fb0cc0-719a-4e9b-94c9-dab2aeb5c53c' # palme.ch
+  - 'editSite:551e35f1-3abb-42f9-9da1-bc8dd959e792' # Einfache Sprache
   - accessplugin-freeform
   - accessplugin-redirect
   - 'createentries:57097925-6551-4ffb-9c2e-19f12b8bab3b' # Aktuell

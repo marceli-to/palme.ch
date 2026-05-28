@@ -53,7 +53,7 @@ fields:
       showUnpermittedVolumes: false
       uiMode: enlarged
     translationKeyFormat: null
-    translationMethod: none
+    translationMethod: site
     type: craft\redactor\Field
   e272265f-2232-498d-8ba1-f071a6050f5b: # Farbe
     columnSuffix: null

@@ -134,7 +134,7 @@ fields:
       maxRows: ''
       minRows: ''
     translationKeyFormat: null
-    translationMethod: none
+    translationMethod: site
     type: craft\fields\Table
   d6c58176-ff64-4fad-99bd-1a4f909d012f: # Bild
     columnSuffix: null
@@ -189,7 +189,7 @@ fields:
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
-    translationMethod: none
+    translationMethod: site
     type: craft\fields\PlainText
   ec19612a-ef72-4ec2-b996-fea5476f174a: # Beschreibung
     columnSuffix: null
@@ -209,5 +209,5 @@ fields:
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
-    translationMethod: none
+    translationMethod: site
     type: craft\fields\PlainText

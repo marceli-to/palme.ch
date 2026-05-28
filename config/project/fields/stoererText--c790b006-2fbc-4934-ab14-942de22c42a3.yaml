@@ -3,7 +3,7 @@ contentColumnType: text
 fieldGroup: fdd7ad79-29c5-4c8f-836a-ce5d1d6f9b9d # Common
 handle: stoererText
 instructions: 'Kurzer Text im Störer.'
-name: 'Störer-Text'
+name: Störer-Text
 searchable: true
 settings:
   byteLimit: null

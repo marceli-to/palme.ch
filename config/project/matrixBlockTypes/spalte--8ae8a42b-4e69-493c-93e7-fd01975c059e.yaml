@@ -94,7 +94,7 @@ fields:
       showUnpermittedVolumes: false
       uiMode: enlarged
     translationKeyFormat: null
-    translationMethod: none
+    translationMethod: site
     type: craft\redactor\Field
   161c3dec-93fc-4c72-a351-35d10c77d14c: # Titel
     columnSuffix: null
@@ -114,7 +114,7 @@ fields:
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
-    translationMethod: none
+    translationMethod: site
     type: craft\fields\PlainText
   5104679b-58cd-414f-b9ef-ee4461015ede: # Icon
     columnSuffix: null

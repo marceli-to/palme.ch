@@ -1,0 +1,9 @@
+baseUrl: '@web/einfache-sprache'
+enabled: '1'
+handle: einfacheSprache
+hasUrls: true
+language: de
+name: 'palme.ch - Einfache Sprache'
+primary: false
+siteGroup: b5cb451a-8d69-4b22-b209-504913826a9c # palme.ch
+sortOrder: 2

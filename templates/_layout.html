@@ -61,7 +61,7 @@
 					    <span class="navbar-toggler-bars"></span>
 					</button>
 
-					<a class="navbar-brand" href="/">
+					<a class="navbar-brand" href="{{ siteUrl('') }}">
 						<img src="/images/logo.png" alt="Stiftung zur Palme">
 					</a>
 				</div>
@@ -73,10 +73,10 @@
 
 					<ul class="navbar-top">
 						<li>
-							<a href="/aktuell{{token}}">Aktuell</a>
+							<a href="{{ siteUrl('aktuell') }}{{token}}">Aktuell</a>
 						</li>
 						<li>
-							<a href="/wohnen-arbeiten/wohnen/angebot{{token}}">Wohnplätze
+							<a href="{{ siteUrl('wohnen-arbeiten/wohnen/angebot') }}{{token}}">Wohnplätze
 								{% if freiePlaetze.freiePlaetze > 0 %}
 									<span class="circle">{{ freiePlaetze.freiePlaetze }}</span>
 								{% endif %}
@@ -84,13 +84,13 @@
 
 						</li>
 						<li>
-							<a href="/stellen-wohnplaetze{{token}}">Stellen</a>
+							<a href="{{ siteUrl('stellen-wohnplaetze') }}{{token}}">Stellen</a>
 						</li>
 						<li>
-							<a href="/kontakt{{token}}">Kontakt</a>
+							<a href="{{ siteUrl('kontakt') }}{{token}}">Kontakt</a>
 						</li>
 						<li>
-							<a href="/spenden{{token}}">Spenden</a>
+							<a href="{{ siteUrl('spenden') }}{{token}}">Spenden</a>
 						</li>
 					</ul>
 
@@ -158,7 +158,7 @@
                             {{ _self.meganav('produkteDienstleistungen') }}
 						</li>
 						<li class="nav-item">
-							<a class="nav-link" href="/palmino">Palmino</a>
+							<a class="nav-link" href="{{ siteUrl('palmino') }}">Palmino</a>
 						</li>
 					</ul>
 				</div>
@@ -217,10 +217,10 @@
 			&copy; {{ now|date('Y')}} – Stiftung zur Palme
 			<ul class="footer-copyright-links">
 				<li>
-					<a href="/impressum{{token}}">Impressum</a>
+					<a href="{{ siteUrl('impressum') }}{{token}}">Impressum</a>
 				</li>
 				<li>
-					<a href="/datenschutz{{token}}">Datenschutz</a>
+					<a href="{{ siteUrl('datenschutz') }}{{token}}">Datenschutz</a>
 				</li>
 				<li>
 					<a href="https://www.stoz.ch" target="_blank">design by stoz</a>
@@ -242,8 +242,16 @@
 	</div>
 
 	<div class="sticky-buttons">
-		<a href="/spenden{{token}}" class="btn btn-donate scroll-hide">Spenden</a>
+		<a href="{{ siteUrl('spenden') }}{{token}}" class="btn btn-donate scroll-hide">Spenden</a>
 		<button type="button" class="btn btn-newsletter scroll-hide" data-toggle="modal" data-target="#newsletterModal">Newsletter</button>
+		{% set otherSite = craft.app.sites.allSites|filter(s => s.id != currentSite.id)|first %}
+		{% if otherSite %}
+			{% set localized = (entry is defined and entry) ? entry.localized.siteId(otherSite.id).one() : null %}
+			{% set switchUrl = localized ? localized.url : otherSite.baseUrl %}
+			<a href="{{ switchUrl }}{{token}}" class="btn btn-lang scroll-hide" rel="alternate" hreflang="{{ otherSite.language }}">
+				{{ otherSite.handle == 'einfacheSprache' ? 'Einfache Sprache' : 'Standardsprache' }}
+			</a>
+		{% endif %}
 		<a href="#" class="btn btn-scrollup">nach oben</a>
 	</div>
 

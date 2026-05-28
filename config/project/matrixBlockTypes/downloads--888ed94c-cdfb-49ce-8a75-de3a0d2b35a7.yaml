@@ -52,7 +52,7 @@ fields:
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
-    translationMethod: none
+    translationMethod: site
     type: craft\fields\PlainText
   61fd7b7d-2d0a-4c49-8c13-5bf1190e689b: # Dateien
     columnSuffix: null

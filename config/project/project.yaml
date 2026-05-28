@@ -1,4 +1,4 @@
-dateModified: 1776953353
+dateModified: 1779970513
 elementSources:
   craft\elements\Entry:
     -
@@ -253,6 +253,7 @@ meta:
     245b021c-0d84-4f1e-92db-80c902603fad: Kontakt # Kontakt
     320a1a12-21b3-410d-b4b6-f6f4974aa9ab: Gallerie # Gallerie
     430efe62-56b8-41ab-bc40-466a1375f0ed: 'Organ / Abteilung' # Organ / Abteilung
+    551e35f1-3abb-42f9-9da1-bc8dd959e792: 'palme.ch - Einfache Sprache' # palme.ch - Einfache Sprache
     557e5b8a-ce54-46d5-a431-2e5613c587a0: Ostendis-Integration # Ostendis-Integration
     674abe59-d8af-4cbd-a39b-af74b9812097: Bereiche # Bereiche
     698c307d-9f2c-4d28-b152-932031bc35b4: 'Bild lg-6' # Bild lg-6

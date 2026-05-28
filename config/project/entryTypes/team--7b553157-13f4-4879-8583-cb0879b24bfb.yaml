@@ -80,7 +80,7 @@ fieldLayouts:
       -
         elements:
           -
-            fieldUid: 9b91a4f8-0360-497d-b62b-4112ed5ec2e8 # Störer anzeigen
+            fieldUid: 9b91a4f8-0360-497d-b62b-4112ed5ec2e8
             instructions: null
             label: null
             required: '0'
@@ -89,7 +89,7 @@ fieldLayouts:
             warning: null
             width: 100
           -
-            fieldUid: c790b006-2fbc-4934-ab14-942de22c42a3 # Störer-Text
+            fieldUid: c790b006-2fbc-4934-ab14-942de22c42a3
             instructions: null
             label: null
             required: '0'
@@ -98,7 +98,7 @@ fieldLayouts:
             warning: null
             width: 100
           -
-            fieldUid: 7342f965-4f16-4776-b088-894a53a86d03 # Störer-Link-Ziel
+            fieldUid: 7342f965-4f16-4776-b088-894a53a86d03
             instructions: null
             label: null
             required: '0'

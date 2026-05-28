@@ -16,6 +16,11 @@ previewTargets:
         - '1'
 propagationMethod: all
 siteSettings:
+  551e35f1-3abb-42f9-9da1-bc8dd959e792: # palme.ch - Einfache Sprache
+    enabledByDefault: true
+    hasUrls: true
+    template: _content_generic
+    uriFormat: spenden
   e9fb0cc0-719a-4e9b-94c9-dab2aeb5c53c: # palme.ch
     enabledByDefault: true
     hasUrls: true

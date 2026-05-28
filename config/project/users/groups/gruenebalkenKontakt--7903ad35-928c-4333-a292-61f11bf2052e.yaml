@@ -3,6 +3,8 @@ handle: gruenebalkenKontakt
 name: 'Grüne Balken & Kontakt'
 permissions:
   - accesscp
+  - 'editSite:e9fb0cc0-719a-4e9b-94c9-dab2aeb5c53c' # palme.ch
+  - 'editSite:551e35f1-3abb-42f9-9da1-bc8dd959e792' # Einfache Sprache
   - 'viewassets:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
   - 'saveassets:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder
   - 'editimages:2719d54b-dedb-4dc7-a559-42dbb0be5122' # Bilder

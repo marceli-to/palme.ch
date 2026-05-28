@@ -89,7 +89,7 @@ fields:
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
-    translationMethod: none
+    translationMethod: site
     type: craft\fields\PlainText
   be9fb8fb-887d-4021-ab53-ed2893b292b4: # Hauptadresse
     columnSuffix: null

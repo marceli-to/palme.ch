@@ -71,7 +71,7 @@ fields:
       showUnpermittedVolumes: false
       uiMode: enlarged
     translationKeyFormat: null
-    translationMethod: none
+    translationMethod: site
     type: craft\redactor\Field
   7df64cb5-a3f2-4df1-a1e6-5dfb8a92476f: # Bild
     columnSuffix: null
@@ -125,7 +125,7 @@ fields:
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
-    translationMethod: none
+    translationMethod: site
     type: craft\fields\PlainText
   c0c755df-ea06-4ce0-80be-56f00a9a0a35: # Position
     columnSuffix: null

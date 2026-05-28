@@ -43,7 +43,7 @@ fields:
       placeholder: null
       uiMode: normal
     translationKeyFormat: null
-    translationMethod: none
+    translationMethod: site
     type: craft\fields\PlainText
   e995064f-fdcb-49a6-8e43-45acbb637df0: # Teammitglied
     columnSuffix: null
