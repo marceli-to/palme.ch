@@ -2070,6 +2070,15 @@ h1, h2, h3, h4, h5, h6, p, ul, ol, blockquote,
      flex-shrink: 0;
 }
 
+/* Keep flex layout when scroll JS toggles Bootstrap's .d-md-block on these
+   buttons, otherwise display:block re-introduces whitespace before the label
+   and the text shifts right. */
+@media (min-width: 768px) {
+     .sticky-buttons .btn.d-md-block {
+          display: flex !important;
+     }
+}
+
 .sticky-buttons .btn + .btn {
      margin-top: 16px;
 }
