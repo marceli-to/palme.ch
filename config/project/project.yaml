@@ -222,6 +222,7 @@ meta:
     8b80f484-e0a6-4433-a9a6-e50bf58e4985: E-Mail # E-Mail
     8f74cd16-5ae1-45f5-b5be-640889a61b0e: Textblock # Textblock
     9ac3114c-0007-4468-9ed9-1b2a7b26d334: Video # Video
+    9b91a4f8-0360-497d-b62b-4112ed5ec2e8: 'Störer anzeigen' # Störer anzeigen
     9c7ccc43-0490-4900-8c1a-31f56f7644fd: Bestellformulare # Bestellformulare
     9cca490c-f472-4af0-9370-3adc5b91cf6a: 'Produkte & Dienstleistungen' # Produkte & Dienstleistungen
     9d2ab402-0e23-430a-9838-acefa96c8b88: Formulare # Formulare
@@ -268,6 +269,7 @@ meta:
     4324c40a-b39b-4628-9d06-b79e136d94f3: 'Nur Bearbeitung' # Nur Bearbeitung
     005087c6-5a28-4285-87d2-83641c907f05: 'Kategorie / Titel' # Kategorie / Titel
     6444c1e2-c21b-46de-8389-5294646fadbf: Palmino # Palmino
+    7342f965-4f16-4776-b088-894a53a86d03: Störer-Link-Ziel # Störer-Link-Ziel
     009605de-f554-4240-8f9e-320864ca87be: Titel # Titel
     23389c6e-5675-4657-83bf-8c8238135c76: Youtube # Youtube
     29307db4-f5d0-4573-9d9e-80c6cdc2373b: Abschnitt # Abschnitt
@@ -308,6 +310,7 @@ meta:
     be9fb8fb-887d-4021-ab53-ed2893b292b4: Hauptadresse # Hauptadresse
     c0c755df-ea06-4ce0-80be-56f00a9a0a35: Position # Position
     c9ecab53-5f9b-4749-9d9b-e2480cb2dbc1: 'Stellen & Wohnplätze' # Stellen & Wohnplätze
+    c790b006-2fbc-4934-ab14-942de22c42a3: Störer-Text # Störer-Text
     c4690086-6d5f-49de-bb8b-ad3cf8ef48ff: Titel # Titel
     ca440dae-ede1-4a06-bb36-4faeae137385: Videos # Videos
     cc47aa48-40ce-4d8a-b190-7aee23476e07: 'Name Organ / Abteilung' # Name Organ / Abteilung
