@@ -246,9 +246,11 @@
 		{% if otherSite %}
 			{% set localized = (entry is defined and entry) ? entry.localized.siteId(otherSite.id).one() : null %}
 			{% set switchUrl = localized ? localized.url : otherSite.baseUrl %}
-			<a href="{{ switchUrl }}{{token}}" class="btn btn-lang scroll-hide" rel="alternate" hreflang="{{ otherSite.language }}">
-				{{ otherSite.handle == 'einfacheSprache' ? 'Einfache Sprache' : 'Standardsprache' }}
-			</a>
+      <!--
+        <a href="{{ switchUrl }}{{token}}" class="btn btn-lang scroll-hide" rel="alternate" hreflang="{{ otherSite.language }}">
+          {{ otherSite.handle == 'einfacheSprache' ? 'Einfache Sprache' : 'Standardsprache' }}
+        </a>
+      -->
 		{% endif %}
     <a href="{{ siteUrl('spenden') }}{{token}}" class="btn btn-donate scroll-hide">Spenden</a>
 		<button type="button" class="btn btn-newsletter scroll-hide" data-toggle="modal" data-target="#newsletterModal">Newsletter</button>
