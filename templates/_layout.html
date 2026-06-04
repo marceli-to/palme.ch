@@ -242,8 +242,6 @@
 	</div>
 
 	<div class="sticky-buttons">
-		<a href="{{ siteUrl('spenden') }}{{token}}" class="btn btn-donate scroll-hide">Spenden</a>
-		<button type="button" class="btn btn-newsletter scroll-hide" data-toggle="modal" data-target="#newsletterModal">Newsletter</button>
 		{% set otherSite = craft.app.sites.allSites|filter(s => s.id != currentSite.id)|first %}
 		{% if otherSite %}
 			{% set localized = (entry is defined and entry) ? entry.localized.siteId(otherSite.id).one() : null %}
@@ -252,6 +250,8 @@
 				{{ otherSite.handle == 'einfacheSprache' ? 'Einfache Sprache' : 'Standardsprache' }}
 			</a>
 		{% endif %}
+    <a href="{{ siteUrl('spenden') }}{{token}}" class="btn btn-donate scroll-hide">Spenden</a>
+		<button type="button" class="btn btn-newsletter scroll-hide" data-toggle="modal" data-target="#newsletterModal">Newsletter</button>
 		<a href="#" class="btn btn-scrollup">nach oben</a>
 	</div>
 
