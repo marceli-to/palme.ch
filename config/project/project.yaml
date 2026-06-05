@@ -112,7 +112,7 @@ fs:
     settings:
       bucket: $OBJECT_STORAGE_BUCKET
       endpoint: $OBJECT_STORAGE_SERVER
-      expires: ''
+      expires: '1 day'
       keyId: $OBJECT_STORAGE_KEY
       region: $OBJECT_STORAGE_REGION
       secret: $OBJECT_STORAGE_SECRET
@@ -125,7 +125,7 @@ fs:
     settings:
       bucket: $OBJECT_STORAGE_BUCKET
       endpoint: $OBJECT_STORAGE_SERVER
-      expires: ''
+      expires: '1 day'
       keyId: $OBJECT_STORAGE_KEY
       region: $OBJECT_STORAGE_REGION
       secret: $OBJECT_STORAGE_SECRET
@@ -138,7 +138,7 @@ fs:
     settings:
       bucket: $OBJECT_STORAGE_BUCKET
       endpoint: $OBJECT_STORAGE_SERVER
-      expires: ''
+      expires: '1 day'
       keyId: $OBJECT_STORAGE_KEY
       region: $OBJECT_STORAGE_REGION
       secret: $OBJECT_STORAGE_SECRET
@@ -151,7 +151,7 @@ fs:
     settings:
       bucket: $OBJECT_STORAGE_BUCKET
       endpoint: $OBJECT_STORAGE_SERVER
-      expires: ''
+      expires: '1 day'
       keyId: $OBJECT_STORAGE_KEY
       region: $OBJECT_STORAGE_REGION
       secret: $OBJECT_STORAGE_SECRET
@@ -164,7 +164,7 @@ fs:
     settings:
       bucket: $OBJECT_STORAGE_BUCKET
       endpoint: $OBJECT_STORAGE_SERVER
-      expires: ''
+      expires: '1 day'
       keyId: $OBJECT_STORAGE_KEY
       region: $OBJECT_STORAGE_REGION
       secret: $OBJECT_STORAGE_SECRET
@@ -177,7 +177,7 @@ fs:
     settings:
       bucket: $OBJECT_STORAGE_BUCKET
       endpoint: $OBJECT_STORAGE_SERVER
-      expires: ''
+      expires: '1 day'
       keyId: $OBJECT_STORAGE_KEY
       region: $OBJECT_STORAGE_REGION
       secret: $OBJECT_STORAGE_SECRET
