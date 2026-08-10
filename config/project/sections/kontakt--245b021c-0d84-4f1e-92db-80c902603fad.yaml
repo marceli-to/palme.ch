@@ -1,7 +1,7 @@
 defaultPlacement: end
 enableVersioning: true
 handle: kontakt
-name: Kontakt
+name: 'Kontakt & Öffnungszeiten'
 previewTargets:
   -
     __assoc__:
